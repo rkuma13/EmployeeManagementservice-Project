@@ -1,0 +1,25 @@
+version: "3"
+
+services:
+
+  mongodb:
+    image: mongo:6
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+
+  backend:
+    build: ./employee-management-backend
+    container_name: springboot-app
+    ports:
+      - "8080:8080"
+    depends_on:
+      - mongodb
+
+  frontend:
+    build: ./employee-management-frontend
+    container_name: angular-app
+    ports:
+      - "4200:80"
+    depends_on:
+      - backend
