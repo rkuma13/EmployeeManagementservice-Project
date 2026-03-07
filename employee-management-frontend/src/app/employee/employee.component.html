@@ -1,0 +1,23 @@
+<h2>Employee Management</h2>
+
+<input [(ngModel)]="emp.name" placeholder="Name">
+<input [(ngModel)]="emp.department" placeholder="Department">
+<input [(ngModel)]="emp.yearlyCTC" placeholder="Yearly CTC">
+
+<button (click)="save()">Save</button>
+
+<hr>
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Department</th>
+<th>Yearly CTC</th>
+</tr>
+
+<tr *ngFor="let e of employees">
+<td>{{e.name}}</td>
+<td>{{e.department}}</td>
+<td>{{e.yearlyCTC}}</td>
+</tr>
+</table>
