@@ -1,0 +1,1001 @@
+medicine_id,medicine_name,generic_name,dosage_form,manufacturer,batch_number,barcode,expiry_date,purchase_price_inr,selling_price_inr,quantity_in_stock,reorder_level,gst_percent,category
+MED00001,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00001,89010000000001,2027-05-15,2.87,5.42,281,15,18,Supplement
+MED00002,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00002,89010000000002,2027-09-19,408.35,667.31,432,10,12,Medical Device
+MED00003,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00003,89010000000003,2027-05-18,5.4,8.6,574,15,18,Supplement
+MED00004,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00004,89010000000004,2028-06-18,31.03,53.63,459,30,12,General
+MED00005,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00005,89010000000005,2029-08-06,35.68,62.66,348,20,12,General
+MED00006,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00006,89010000000006,2027-10-20,60.07,98.96,94,25,18,Hygiene
+MED00007,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00007,89010000000007,2028-09-16,79.16,102.43,44,50,18,Personal Care
+MED00008,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00008,89010000000008,2027-09-02,4.43,7.38,565,20,18,Supplement
+MED00009,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00009,89010000000009,2028-04-21,6.39,8.75,71,10,12,Prescription
+MED00010,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00010,89010000000010,2028-07-13,11.63,19.06,103,25,12,General
+MED00011,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00011,89010000000011,2028-02-21,5.71,7.73,379,20,12,Prescription
+MED00012,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00012,89010000000012,2028-03-09,11.53,18.28,546,50,12,General
+MED00013,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00013,89010000000013,2030-05-08,17.66,27.3,224,50,5,Medical Supply
+MED00014,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00014,89010000000014,2028-07-06,1.2,1.83,32,20,5,General
+MED00015,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00015,89010000000015,2028-12-28,20.5,33.64,217,50,5,Medical Supply
+MED00016,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00016,89010000000016,2028-01-11,14.42,22.89,271,15,5,Medical Supply
+MED00017,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00017,89010000000017,2029-08-18,17.83,28.73,597,25,5,Medical Supply
+MED00018,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00018,89010000000018,2030-01-31,49.0,69.15,505,10,12,General
+MED00019,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00019,89010000000019,2028-02-15,41.21,61.72,432,30,12,General
+MED00020,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00020,89010000000020,2030-03-12,16.73,19.86,257,30,5,Medical Supply
+MED00021,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00021,89010000000021,2030-03-28,2.96,4.87,273,50,18,Supplement
+MED00022,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00022,89010000000022,2029-10-09,42.52,53.12,3,50,12,General
+MED00023,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00023,89010000000023,2028-03-24,5.59,7.8,519,10,18,Supplement
+MED00024,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00024,89010000000024,2028-05-05,5.45,8.28,156,20,18,Supplement
+MED00025,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00025,89010000000025,2027-03-26,4.52,9.06,331,25,18,Supplement
+MED00026,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00026,89010000000026,2028-07-27,106.35,169.37,59,15,18,Medical Device
+MED00027,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00027,89010000000027,2029-12-14,13.1,16.78,70,30,12,General
+MED00028,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00028,89010000000028,2030-04-23,36.12,54.69,169,20,12,General
+MED00029,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00029,89010000000029,2030-04-02,3.91,6.89,205,50,5,Prescription
+MED00030,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00030,89010000000030,2029-09-07,5.58,7.65,529,25,12,Prescription
+MED00031,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00031,89010000000031,2027-05-07,68.06,80.26,567,15,18,Hygiene
+MED00032,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00032,89010000000032,2028-07-05,1.34,1.84,69,10,5,General
+MED00033,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00033,89010000000033,2028-10-15,28.97,43.23,497,15,12,General
+MED00034,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00034,89010000000034,2030-06-17,21.92,33.06,484,15,5,Medical Supply
+MED00035,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00035,89010000000035,2027-10-04,4.03,6.04,99,50,5,Prescription
+MED00036,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00036,89010000000036,2027-07-13,15.01,21.67,100,10,5,Medical Supply
+MED00037,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00037,89010000000037,2028-08-15,3.1,4.68,196,15,18,Supplement
+MED00038,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00038,89010000000038,2028-10-15,42.51,50.54,473,15,12,General
+MED00039,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00039,89010000000039,2027-10-11,517.42,775.2,51,50,12,Medical Device
+MED00040,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00040,89010000000040,2028-07-21,12.26,17.16,170,25,12,General
+MED00041,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00041,89010000000041,2027-07-23,3.6,6.98,168,25,18,Supplement
+MED00042,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00042,89010000000042,2028-10-29,17.09,25.27,433,50,5,Medical Supply
+MED00043,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00043,89010000000043,2029-12-15,438.38,798.38,158,15,12,Medical Device
+MED00044,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00044,89010000000044,2030-04-08,19.57,27.38,62,50,5,Medical Supply
+MED00045,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00045,89010000000045,2030-01-17,32.0,53.4,543,15,12,General
+MED00046,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00046,89010000000046,2027-08-12,42.39,55.05,69,50,12,General
+MED00047,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00047,89010000000047,2028-08-10,18.2,27.61,592,30,5,Medical Supply
+MED00048,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00048,89010000000048,2030-05-25,22.67,28.53,535,20,5,Medical Supply
+MED00049,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00049,89010000000049,2028-07-25,60.63,94.46,271,25,18,Hygiene
+MED00050,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00050,89010000000050,2028-12-31,15.22,25.29,74,10,5,Medical Supply
+MED00051,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00051,89010000000051,2027-08-22,3.08,4.67,550,15,18,Supplement
+MED00052,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00052,89010000000052,2027-08-12,5.83,8.08,250,20,12,Prescription
+MED00053,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00053,89010000000053,2028-12-03,480.13,726.02,541,10,12,Medical Device
+MED00054,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00054,89010000000054,2027-12-25,3.37,5.43,270,10,18,Supplement
+MED00055,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00055,89010000000055,2028-10-02,42.87,61.11,288,30,12,General
+MED00056,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00056,89010000000056,2030-01-23,20.27,27.79,500,20,5,Medical Supply
+MED00057,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00057,89010000000057,2029-08-08,10.81,19.67,283,10,12,General
+MED00058,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00058,89010000000058,2028-02-18,19.38,26.01,452,30,5,Medical Supply
+MED00059,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00059,89010000000059,2027-08-26,2.73,4.96,152,30,18,Supplement
+MED00060,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00060,89010000000060,2028-01-22,409.71,692.82,440,15,12,Medical Device
+MED00061,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00061,89010000000061,2029-03-26,1.15,1.85,215,50,5,General
+MED00062,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00062,89010000000062,2029-07-04,502.27,799.69,158,15,12,Medical Device
+MED00063,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00063,89010000000063,2029-07-16,41.2,54.07,25,15,12,General
+MED00064,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00064,89010000000064,2028-08-14,35.1,44.5,273,15,12,General
+MED00065,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00065,89010000000065,2029-11-12,1.32,2.03,227,15,5,General
+MED00066,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00066,89010000000066,2028-07-03,101.18,148.94,228,10,18,Medical Device
+MED00067,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00067,89010000000067,2027-08-14,19.09,25.0,285,20,5,Medical Supply
+MED00068,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00068,89010000000068,2029-01-31,503.67,674.75,28,10,12,Medical Device
+MED00069,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00069,89010000000069,2028-09-18,20.98,29.59,39,10,5,Medical Supply
+MED00070,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00070,89010000000070,2029-09-03,64.76,92.93,523,10,18,Hygiene
+MED00071,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00071,89010000000071,2027-06-23,18.54,27.54,446,10,5,Medical Supply
+MED00072,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00072,89010000000072,2029-04-08,4.55,6.78,441,10,5,Prescription
+MED00073,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00073,89010000000073,2028-12-26,87.75,112.95,127,50,18,Personal Care
+MED00074,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00074,89010000000074,2029-01-21,31.17,44.73,412,50,12,General
+MED00075,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00075,89010000000075,2029-05-09,33.35,48.07,178,30,12,General
+MED00076,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00076,89010000000076,2028-12-06,2.52,3.66,293,15,5,General
+MED00077,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00077,89010000000077,2029-11-01,69.48,91.47,452,25,18,Hygiene
+MED00078,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00078,89010000000078,2027-09-14,40.51,58.01,290,30,12,General
+MED00079,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00079,89010000000079,2028-07-18,13.22,16.86,317,15,12,General
+MED00080,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00080,89010000000080,2028-08-07,1.33,1.84,486,30,5,General
+MED00081,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00081,89010000000081,2030-06-15,34.37,49.13,199,50,12,General
+MED00082,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00082,89010000000082,2028-01-21,30.65,38.19,5,10,12,General
+MED00083,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00083,89010000000083,2029-10-31,4.81,8.9,51,30,18,Supplement
+MED00084,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00084,89010000000084,2027-12-23,15.49,22.87,475,50,5,Medical Supply
+MED00085,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00085,89010000000085,2029-09-16,72.0,92.29,516,25,18,Hygiene
+MED00086,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00086,89010000000086,2029-11-21,41.34,61.05,460,20,12,General
+MED00087,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00087,89010000000087,2030-02-24,17.28,25.25,496,50,5,Medical Supply
+MED00088,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00088,89010000000088,2028-07-17,93.09,154.22,278,20,18,Medical Device
+MED00089,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00089,89010000000089,2028-01-27,48.31,66.75,236,25,12,General
+MED00090,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00090,89010000000090,2029-07-21,12.43,18.07,417,20,12,General
+MED00091,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00091,89010000000091,2029-08-01,4.55,5.43,398,30,5,Prescription
+MED00092,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00092,89010000000092,2029-05-12,22.71,29.24,488,10,5,Medical Supply
+MED00093,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00093,89010000000093,2029-07-30,4.33,7.7,551,50,18,Supplement
+MED00094,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00094,89010000000094,2029-12-18,28.25,36.29,224,20,12,General
+MED00095,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00095,89010000000095,2029-06-30,73.44,101.92,169,25,18,Hygiene
+MED00096,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00096,89010000000096,2027-05-19,468.49,633.84,403,30,12,Medical Device
+MED00097,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00097,89010000000097,2027-12-27,29.2,47.75,472,15,12,General
+MED00098,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00098,89010000000098,2029-10-11,4.36,5.97,334,20,5,Prescription
+MED00099,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00099,89010000000099,2028-08-22,28.96,49.67,83,25,12,General
+MED00100,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00100,89010000000100,2028-06-26,5.46,7.26,70,50,12,Prescription
+MED00101,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00101,89010000000101,2028-05-06,26.27,37.26,20,30,12,General
+MED00102,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00102,89010000000102,2030-05-23,3.22,5.46,223,25,18,Supplement
+MED00103,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00103,89010000000103,2027-11-14,35.23,49.85,167,20,12,General
+MED00104,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00104,89010000000104,2030-06-16,107.86,141.49,384,25,18,Medical Device
+MED00105,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00105,89010000000105,2028-08-03,21.86,33.38,104,50,5,Medical Supply
+MED00106,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00106,89010000000106,2027-11-27,76.97,110.78,579,10,18,Personal Care
+MED00107,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00107,89010000000107,2027-08-13,5.91,8.9,518,50,12,Prescription
+MED00108,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00108,89010000000108,2027-10-27,37.06,57.57,443,20,12,General
+MED00109,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00109,89010000000109,2029-09-01,46.37,65.88,180,50,12,General
+MED00110,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00110,89010000000110,2030-03-31,78.69,119.1,495,25,18,Personal Care
+MED00111,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00111,89010000000111,2029-01-13,17.46,25.32,251,10,5,Medical Supply
+MED00112,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00112,89010000000112,2030-06-04,13.61,24.48,388,20,5,Medical Supply
+MED00113,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00113,89010000000113,2029-12-17,41.78,54.18,217,20,12,General
+MED00114,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00114,89010000000114,2028-10-10,80.27,104.25,569,10,18,Personal Care
+MED00115,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00115,89010000000115,2029-07-04,30.51,42.91,500,30,12,General
+MED00116,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00116,89010000000116,2029-09-27,34.07,52.06,17,10,12,General
+MED00117,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00117,89010000000117,2028-12-11,28.51,41.31,595,20,12,General
+MED00118,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00118,89010000000118,2030-04-25,34.42,46.45,338,20,12,General
+MED00119,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00119,89010000000119,2028-07-09,17.07,23.25,123,50,5,Medical Supply
+MED00120,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00120,89010000000120,2028-04-07,488.09,677.42,196,15,12,Medical Device
+MED00121,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00121,89010000000121,2030-03-03,22.16,29.22,289,10,5,Medical Supply
+MED00122,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00122,89010000000122,2028-03-26,6.46,7.45,309,10,12,Prescription
+MED00123,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00123,89010000000123,2027-07-14,1.29,1.86,566,20,5,General
+MED00124,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00124,89010000000124,2027-10-21,33.99,53.02,12,30,12,General
+MED00125,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00125,89010000000125,2028-04-05,73.79,90.73,52,20,18,Hygiene
+MED00126,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00126,89010000000126,2029-06-22,12.53,19.29,503,10,12,General
+MED00127,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00127,89010000000127,2028-01-24,41.46,59.65,576,20,12,General
+MED00128,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00128,89010000000128,2029-07-24,447.79,787.86,231,30,12,Medical Device
+MED00129,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00129,89010000000129,2029-08-19,100.25,156.81,312,30,18,Medical Device
+MED00130,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00130,89010000000130,2028-05-23,3.2,4.7,216,20,18,Supplement
+MED00131,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00131,89010000000131,2030-04-28,34.23,55.69,76,15,12,General
+MED00132,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00132,89010000000132,2029-11-11,74.71,118.44,298,10,18,Personal Care
+MED00133,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00133,89010000000133,2027-08-17,16.45,23.24,239,20,5,Medical Supply
+MED00134,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00134,89010000000134,2029-08-11,3.82,5.62,117,30,5,Prescription
+MED00135,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00135,89010000000135,2028-01-10,16.95,24.42,73,10,5,Medical Supply
+MED00136,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00136,89010000000136,2028-11-05,20.34,29.28,449,10,5,Medical Supply
+MED00137,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00137,89010000000137,2028-10-02,4.09,6.44,512,30,18,Supplement
+MED00138,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00138,89010000000138,2029-08-25,1.16,1.85,330,30,5,General
+MED00139,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00139,89010000000139,2027-05-06,18.2,32.67,275,30,5,Medical Supply
+MED00140,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00140,89010000000140,2030-02-19,33.09,54.41,452,20,12,General
+MED00141,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00141,89010000000141,2027-09-27,35.07,50.97,481,20,12,General
+MED00142,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00142,89010000000142,2028-02-17,3.22,4.86,337,25,18,Supplement
+MED00143,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00143,89010000000143,2030-04-24,3.69,6.74,37,25,18,Supplement
+MED00144,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00144,89010000000144,2029-06-29,3.19,5.18,526,10,18,Supplement
+MED00145,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00145,89010000000145,2027-07-14,31.69,52.28,192,30,12,General
+MED00146,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00146,89010000000146,2027-07-08,15.56,24.9,208,20,5,Medical Supply
+MED00147,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00147,89010000000147,2029-12-11,17.15,23.15,124,10,5,Medical Supply
+MED00148,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00148,89010000000148,2028-02-12,25.3,40.08,318,30,12,General
+MED00149,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00149,89010000000149,2027-11-12,29.73,37.54,472,10,12,General
+MED00150,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00150,89010000000150,2030-01-30,105.32,170.61,279,25,18,Medical Device
+MED00151,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00151,89010000000151,2029-10-15,27.89,45.22,564,15,12,General
+MED00152,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00152,89010000000152,2027-12-29,5.47,8.91,71,20,18,Supplement
+MED00153,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00153,89010000000153,2030-01-27,63.1,86.74,273,10,18,Hygiene
+MED00154,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00154,89010000000154,2029-12-21,20.69,29.59,152,25,5,Medical Supply
+MED00155,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00155,89010000000155,2030-04-10,509.95,781.06,386,25,12,Medical Device
+MED00156,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00156,89010000000156,2030-06-08,31.19,40.11,392,15,12,General
+MED00157,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00157,89010000000157,2029-11-17,74.56,97.73,390,25,18,Hygiene
+MED00158,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00158,89010000000158,2030-01-02,46.15,64.95,37,15,12,General
+MED00159,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00159,89010000000159,2029-09-11,3.38,4.52,102,30,18,Supplement
+MED00160,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00160,89010000000160,2029-07-11,45.78,70.82,158,10,12,General
+MED00161,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00161,89010000000161,2029-06-16,72.35,99.22,82,20,18,Hygiene
+MED00162,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00162,89010000000162,2029-01-01,3.64,6.42,499,30,18,Supplement
+MED00163,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00163,89010000000163,2028-07-02,108.74,162.42,92,25,18,Medical Device
+MED00164,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00164,89010000000164,2029-09-18,2.92,4.54,170,50,18,Supplement
+MED00165,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00165,89010000000165,2027-07-17,64.59,83.34,300,20,18,Hygiene
+MED00166,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00166,89010000000166,2029-07-15,5.49,7.54,579,50,18,Supplement
+MED00167,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00167,89010000000167,2029-05-16,13.54,16.84,246,25,12,General
+MED00168,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00168,89010000000168,2028-08-26,16.0,24.74,470,20,5,Medical Supply
+MED00169,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00169,89010000000169,2028-11-03,13.78,25.0,559,15,5,Medical Supply
+MED00170,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00170,89010000000170,2028-11-26,19.25,33.34,434,50,5,Medical Supply
+MED00171,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00171,89010000000171,2029-05-20,3.84,6.26,494,10,5,Prescription
+MED00172,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00172,89010000000172,2028-11-19,22.89,31.94,302,10,5,Medical Supply
+MED00173,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00173,89010000000173,2027-04-10,19.7,28.59,579,50,5,Medical Supply
+MED00174,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00174,89010000000174,2030-01-05,82.04,108.69,293,15,18,Personal Care
+MED00175,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00175,89010000000175,2028-08-19,3.7,6.34,140,50,5,Prescription
+MED00176,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00176,89010000000176,2028-12-16,1.25,2.17,451,10,5,General
+MED00177,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00177,89010000000177,2028-11-18,12.05,17.1,334,50,12,General
+MED00178,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00178,89010000000178,2029-04-12,507.77,774.23,543,30,12,Medical Device
+MED00179,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00179,89010000000179,2029-12-05,20.12,27.53,302,50,5,Medical Supply
+MED00180,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00180,89010000000180,2027-08-26,16.73,23.78,144,15,5,Medical Supply
+MED00181,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00181,89010000000181,2030-05-09,4.39,6.32,374,10,18,Supplement
+MED00182,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00182,89010000000182,2027-12-03,480.69,746.59,465,20,12,Medical Device
+MED00183,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00183,89010000000183,2029-05-13,21.37,30.54,380,10,5,Medical Supply
+MED00184,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00184,89010000000184,2030-05-17,74.52,100.74,335,30,18,Personal Care
+MED00185,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00185,89010000000185,2028-12-02,14.02,25.0,418,10,5,Medical Supply
+MED00186,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00186,89010000000186,2029-12-27,91.08,154.12,118,10,18,Medical Device
+MED00187,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00187,89010000000187,2029-10-09,4.55,7.52,379,50,18,Supplement
+MED00188,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00188,89010000000188,2029-07-30,478.68,774.79,158,25,12,Medical Device
+MED00189,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00189,89010000000189,2029-07-07,83.66,104.97,286,10,18,Personal Care
+MED00190,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00190,89010000000190,2028-07-20,17.18,21.82,371,10,5,Medical Supply
+MED00191,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00191,89010000000191,2027-07-27,5.68,7.44,407,20,12,Prescription
+MED00192,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00192,89010000000192,2027-09-28,15.9,25.14,217,50,5,Medical Supply
+MED00193,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00193,89010000000193,2029-02-05,1.32,1.9,249,15,5,General
+MED00194,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00194,89010000000194,2028-05-22,496.47,669.82,600,15,12,Medical Device
+MED00195,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00195,89010000000195,2027-03-30,51.61,64.17,283,15,12,General
+MED00196,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00196,89010000000196,2027-11-05,34.34,60.36,26,15,12,General
+MED00197,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00197,89010000000197,2029-01-16,27.06,37.27,16,15,12,General
+MED00198,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00198,89010000000198,2030-03-06,29.31,48.58,116,50,12,General
+MED00199,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00199,89010000000199,2030-02-08,6.16,9.09,111,25,12,Prescription
+MED00200,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00200,89010000000200,2030-02-24,1.27,1.82,308,25,5,General
+MED00201,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00201,89010000000201,2029-06-24,32.44,56.06,436,50,12,General
+MED00202,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00202,89010000000202,2027-08-22,15.78,20.16,82,20,5,Medical Supply
+MED00203,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00203,89010000000203,2030-04-21,20.68,25.82,332,25,5,Medical Supply
+MED00204,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00204,89010000000204,2030-01-23,16.47,20.43,440,10,5,Medical Supply
+MED00205,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00205,89010000000205,2028-06-07,504.91,701.41,440,25,12,Medical Device
+MED00206,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00206,89010000000206,2029-06-18,13.86,22.15,425,50,5,Medical Supply
+MED00207,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00207,89010000000207,2029-04-29,20.35,22.92,156,50,5,Medical Supply
+MED00208,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00208,89010000000208,2027-10-01,13.03,17.88,442,10,12,General
+MED00209,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00209,89010000000209,2030-05-07,51.26,64.51,61,30,12,General
+MED00210,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00210,89010000000210,2029-07-13,3.41,5.03,362,50,18,Supplement
+MED00211,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00211,89010000000211,2028-11-03,1.11,2.05,319,20,5,General
+MED00212,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00212,89010000000212,2029-12-06,44.44,64.42,229,10,12,General
+MED00213,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00213,89010000000213,2028-10-15,3.31,5.56,587,15,18,Supplement
+MED00214,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00214,89010000000214,2030-05-08,88.32,121.81,26,30,18,Personal Care
+MED00215,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00215,89010000000215,2027-05-23,19.36,24.43,184,20,5,Medical Supply
+MED00216,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00216,89010000000216,2029-03-12,72.64,92.7,6,15,18,Hygiene
+MED00217,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00217,89010000000217,2027-08-14,4.23,6.35,145,50,18,Supplement
+MED00218,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00218,89010000000218,2028-06-07,5.07,7.51,385,25,18,Supplement
+MED00219,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00219,89010000000219,2029-01-17,87.52,136.06,581,30,18,Medical Device
+MED00220,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00220,89010000000220,2027-07-04,38.41,55.33,83,20,12,General
+MED00221,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00221,89010000000221,2029-09-15,74.4,113.09,424,20,18,Personal Care
+MED00222,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00222,89010000000222,2029-08-21,6.42,8.39,113,20,12,Prescription
+MED00223,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00223,89010000000223,2028-12-15,4.99,8.4,46,15,18,Supplement
+MED00224,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00224,89010000000224,2028-05-16,2.73,3.82,308,15,5,General
+MED00225,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00225,89010000000225,2029-01-24,97.31,150.14,122,10,18,Medical Device
+MED00226,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00226,89010000000226,2029-05-11,43.09,64.46,545,50,12,General
+MED00227,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00227,89010000000227,2027-08-19,5.46,7.24,406,50,12,Prescription
+MED00228,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00228,89010000000228,2028-12-25,12.52,19.39,589,25,12,General
+MED00229,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00229,89010000000229,2028-11-06,28.97,47.1,117,25,12,General
+MED00230,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00230,89010000000230,2029-10-22,78.72,101.91,370,10,18,Personal Care
+MED00231,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00231,89010000000231,2029-06-22,31.97,46.92,536,10,12,General
+MED00232,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00232,89010000000232,2028-06-20,59.74,94.19,341,15,18,Hygiene
+MED00233,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00233,89010000000233,2030-02-01,4.94,9.12,198,20,18,Supplement
+MED00234,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00234,89010000000234,2028-07-20,43.38,58.49,105,15,12,General
+MED00235,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00235,89010000000235,2027-08-26,46.06,67.49,181,50,12,General
+MED00236,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00236,89010000000236,2029-09-29,21.18,31.68,578,50,5,Medical Supply
+MED00237,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00237,89010000000237,2028-01-28,66.12,94.15,450,10,18,Hygiene
+MED00238,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00238,89010000000238,2027-07-18,16.53,25.39,360,30,5,Medical Supply
+MED00239,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00239,89010000000239,2027-07-19,1.1,2.23,377,20,5,General
+MED00240,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00240,89010000000240,2030-01-26,12.54,20.49,393,25,12,General
+MED00241,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00241,89010000000241,2029-10-01,1.14,2.1,585,50,5,General
+MED00242,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00242,89010000000242,2028-01-27,4.63,9.0,63,25,18,Supplement
+MED00243,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00243,89010000000243,2027-09-13,61.3,85.61,516,50,18,Hygiene
+MED00244,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00244,89010000000244,2029-09-09,15.79,21.8,536,30,5,Medical Supply
+MED00245,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00245,89010000000245,2029-05-26,101.62,136.05,418,20,18,Medical Device
+MED00246,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00246,89010000000246,2027-08-06,67.57,88.7,337,10,18,Hygiene
+MED00247,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00247,89010000000247,2028-01-26,18.82,23.38,341,10,5,Medical Supply
+MED00248,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00248,89010000000248,2028-12-19,6.29,9.08,401,15,12,Prescription
+MED00249,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00249,89010000000249,2030-05-12,104.3,164.39,385,50,18,Medical Device
+MED00250,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00250,89010000000250,2027-10-02,4.95,7.93,433,30,18,Supplement
+MED00251,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00251,89010000000251,2028-06-05,36.02,63.25,349,25,12,General
+MED00252,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00252,89010000000252,2027-08-30,46.21,64.17,302,10,12,General
+MED00253,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00253,89010000000253,2027-06-10,4.66,7.95,344,30,18,Supplement
+MED00254,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00254,89010000000254,2028-03-29,38.36,55.15,169,50,12,General
+MED00255,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00255,89010000000255,2029-09-19,30.69,38.34,291,50,12,General
+MED00256,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00256,89010000000256,2028-12-17,27.77,45.47,480,15,12,General
+MED00257,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00257,89010000000257,2029-10-25,15.39,22.1,288,25,5,Medical Supply
+MED00258,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00258,89010000000258,2028-05-06,34.7,56.11,141,20,12,General
+MED00259,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00259,89010000000259,2030-05-03,6.67,8.9,105,50,12,Prescription
+MED00260,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00260,89010000000260,2027-09-12,96.17,153.22,164,20,18,Medical Device
+MED00261,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00261,89010000000261,2027-09-28,35.88,54.37,227,25,12,General
+MED00262,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00262,89010000000262,2027-07-12,31.79,47.83,405,30,12,General
+MED00263,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00263,89010000000263,2029-04-30,11.76,16.65,229,10,12,General
+MED00264,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00264,89010000000264,2028-01-18,63.16,98.56,140,10,18,Hygiene
+MED00265,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00265,89010000000265,2029-11-09,40.56,57.03,459,30,12,General
+MED00266,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00266,89010000000266,2028-06-08,20.43,26.31,153,30,5,Medical Supply
+MED00267,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00267,89010000000267,2027-11-07,31.21,43.77,295,15,12,General
+MED00268,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00268,89010000000268,2029-10-16,35.49,49.2,64,10,12,General
+MED00269,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00269,89010000000269,2027-04-27,432.22,654.19,527,30,12,Medical Device
+MED00270,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00270,89010000000270,2027-03-28,33.37,45.45,361,15,12,General
+MED00271,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00271,89010000000271,2030-03-01,13.66,18.65,369,10,12,General
+MED00272,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00272,89010000000272,2030-05-02,5.59,7.29,20,25,18,Supplement
+MED00273,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00273,89010000000273,2029-04-27,3.62,7.68,259,50,18,Supplement
+MED00274,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00274,89010000000274,2028-07-30,6.5,7.87,106,30,12,Prescription
+MED00275,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00275,89010000000275,2029-03-15,1.32,1.89,559,20,5,General
+MED00276,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00276,89010000000276,2029-11-29,13.74,24.07,186,15,5,Medical Supply
+MED00277,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00277,89010000000277,2027-06-08,13.66,20.9,300,15,5,Medical Supply
+MED00278,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00278,89010000000278,2028-12-30,1.2,2.21,317,30,5,General
+MED00279,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00279,89010000000279,2028-08-24,33.17,51.44,37,50,12,General
+MED00280,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00280,89010000000280,2029-02-01,1.32,2.02,279,10,5,General
+MED00281,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00281,89010000000281,2029-09-10,4.57,7.17,395,20,18,Supplement
+MED00282,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00282,89010000000282,2029-04-15,38.51,56.25,531,20,12,General
+MED00283,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00283,89010000000283,2029-08-22,11.68,16.66,184,30,12,General
+MED00284,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00284,89010000000284,2028-11-19,68.29,89.58,313,25,18,Hygiene
+MED00285,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00285,89010000000285,2029-03-13,16.23,24.81,457,10,5,Medical Supply
+MED00286,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00286,89010000000286,2029-08-31,89.31,125.07,281,50,18,Personal Care
+MED00287,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00287,89010000000287,2029-07-03,13.2,19.26,372,30,12,General
+MED00288,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00288,89010000000288,2028-01-11,2.33,3.36,448,10,5,General
+MED00289,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00289,89010000000289,2029-04-04,5.45,7.51,392,30,12,Prescription
+MED00290,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00290,89010000000290,2029-04-22,16.36,22.96,380,25,5,Medical Supply
+MED00291,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00291,89010000000291,2029-04-14,5.31,7.7,407,20,18,Supplement
+MED00292,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00292,89010000000292,2027-05-17,3.09,5.64,190,25,18,Supplement
+MED00293,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00293,89010000000293,2028-09-11,3.03,5.75,266,50,18,Supplement
+MED00294,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00294,89010000000294,2029-12-24,88.72,136.86,204,10,18,Medical Device
+MED00295,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00295,89010000000295,2029-09-21,43.39,63.07,89,50,12,General
+MED00296,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00296,89010000000296,2027-08-04,5.84,7.8,563,30,12,Prescription
+MED00297,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00297,89010000000297,2028-03-15,36.33,63.05,370,30,12,General
+MED00298,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00298,89010000000298,2028-07-21,44.56,64.67,505,10,12,General
+MED00299,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00299,89010000000299,2030-04-27,16.82,20.16,132,30,5,Medical Supply
+MED00300,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00300,89010000000300,2029-11-29,4.37,7.74,538,25,18,Supplement
+MED00301,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00301,89010000000301,2027-12-06,11.02,18.3,324,50,12,General
+MED00302,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00302,89010000000302,2029-02-27,5.3,7.56,131,30,18,Supplement
+MED00303,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00303,89010000000303,2029-08-27,49.85,63.83,514,10,12,General
+MED00304,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00304,89010000000304,2028-02-25,107.7,142.5,165,20,18,Medical Device
+MED00305,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00305,89010000000305,2028-10-26,4.75,9.11,80,20,18,Supplement
+MED00306,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00306,89010000000306,2027-12-06,18.6,25.64,310,30,5,Medical Supply
+MED00307,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00307,89010000000307,2028-02-03,40.13,61.9,175,50,12,General
+MED00308,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00308,89010000000308,2030-05-22,59.82,101.21,42,10,18,Hygiene
+MED00309,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00309,89010000000309,2028-09-17,20.08,31.79,215,30,5,Medical Supply
+MED00310,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00310,89010000000310,2030-04-15,39.87,53.08,296,50,12,General
+MED00311,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00311,89010000000311,2028-11-23,4.29,6.58,464,10,18,Supplement
+MED00312,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00312,89010000000312,2029-12-10,31.52,44.92,475,15,12,General
+MED00313,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00313,89010000000313,2029-03-01,70.86,91.56,408,15,18,Hygiene
+MED00314,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00314,89010000000314,2029-01-06,2.79,5.06,247,25,18,Supplement
+MED00315,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00315,89010000000315,2027-10-09,51.14,69.19,51,20,12,General
+MED00316,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00316,89010000000316,2028-08-14,36.27,51.85,163,20,12,General
+MED00317,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00317,89010000000317,2028-02-14,4.07,6.72,510,30,5,Prescription
+MED00318,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00318,89010000000318,2027-05-11,35.92,59.37,92,25,12,General
+MED00319,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00319,89010000000319,2029-03-16,3.88,6.3,49,10,5,Prescription
+MED00320,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00320,89010000000320,2028-10-30,38.91,52.4,549,10,12,General
+MED00321,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00321,89010000000321,2029-04-12,16.4,22.82,412,20,5,Medical Supply
+MED00322,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00322,89010000000322,2028-04-26,437.47,696.61,371,30,12,Medical Device
+MED00323,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00323,89010000000323,2030-04-24,16.05,20.45,286,30,5,Medical Supply
+MED00324,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00324,89010000000324,2029-06-08,3.12,4.96,382,20,18,Supplement
+MED00325,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00325,89010000000325,2028-05-05,46.13,56.5,521,25,12,General
+MED00326,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00326,89010000000326,2029-02-04,45.64,65.2,485,30,12,General
+MED00327,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00327,89010000000327,2028-01-05,4.9,7.99,335,30,18,Supplement
+MED00328,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00328,89010000000328,2028-11-26,86.35,113.64,344,30,18,Personal Care
+MED00329,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00329,89010000000329,2028-11-27,19.84,32.05,486,10,5,Medical Supply
+MED00330,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00330,89010000000330,2028-12-14,32.6,54.8,27,30,12,General
+MED00331,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00331,89010000000331,2028-07-03,20.4,30.93,52,30,5,Medical Supply
+MED00332,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00332,89010000000332,2029-05-11,74.92,114.75,151,50,18,Personal Care
+MED00333,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00333,89010000000333,2028-04-18,2.94,4.69,19,25,18,Supplement
+MED00334,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00334,89010000000334,2029-07-12,4.52,6.71,513,30,5,Prescription
+MED00335,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00335,89010000000335,2028-01-01,1.25,2.3,531,15,5,General
+MED00336,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00336,89010000000336,2030-03-05,39.87,52.78,385,20,12,General
+MED00337,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00337,89010000000337,2029-02-23,481.04,780.72,559,20,12,Medical Device
+MED00338,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00338,89010000000338,2029-12-10,17.46,24.37,196,15,5,Medical Supply
+MED00339,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00339,89010000000339,2028-11-05,102.24,145.91,212,50,18,Medical Device
+MED00340,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00340,89010000000340,2030-05-15,5.58,8.55,280,20,12,Prescription
+MED00341,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00341,89010000000341,2029-06-10,3.89,6.8,353,15,18,Supplement
+MED00342,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00342,89010000000342,2029-03-03,11.57,18.36,452,50,12,General
+MED00343,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00343,89010000000343,2030-04-01,4.3,5.61,277,30,5,Prescription
+MED00344,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00344,89010000000344,2028-07-27,83.26,113.6,248,10,18,Personal Care
+MED00345,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00345,89010000000345,2027-07-10,27.51,40.72,102,25,12,General
+MED00346,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00346,89010000000346,2027-04-04,45.08,70.29,563,15,12,General
+MED00347,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00347,89010000000347,2029-11-26,34.31,55.2,204,20,12,General
+MED00348,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00348,89010000000348,2030-06-12,13.02,20.03,237,30,12,General
+MED00349,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00349,89010000000349,2028-03-17,1.36,1.82,427,15,5,General
+MED00350,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00350,89010000000350,2030-01-02,4.56,7.92,190,50,18,Supplement
+MED00351,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00351,89010000000351,2027-04-12,1.26,2.26,305,30,5,General
+MED00352,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00352,89010000000352,2028-10-27,67.33,91.09,465,50,18,Hygiene
+MED00353,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00353,89010000000353,2030-01-20,42.67,57.55,479,20,12,General
+MED00354,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00354,89010000000354,2029-10-19,35.97,59.63,263,50,12,General
+MED00355,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00355,89010000000355,2030-05-30,100.01,157.89,197,15,18,Medical Device
+MED00356,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00356,89010000000356,2029-08-16,3.69,7.47,527,20,18,Supplement
+MED00357,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00357,89010000000357,2028-01-06,43.09,49.59,488,20,12,General
+MED00358,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00358,89010000000358,2028-07-19,4.55,6.83,457,20,18,Supplement
+MED00359,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00359,89010000000359,2027-04-17,19.8,28.77,267,50,5,Medical Supply
+MED00360,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00360,89010000000360,2029-11-02,3.0,5.13,314,15,18,Supplement
+MED00361,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00361,89010000000361,2027-11-20,100.1,142.26,302,20,18,Medical Device
+MED00362,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00362,89010000000362,2029-11-28,48.91,65.19,156,25,12,General
+MED00363,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00363,89010000000363,2030-04-22,35.22,53.11,482,30,12,General
+MED00364,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00364,89010000000364,2027-09-08,28.9,39.62,538,25,12,General
+MED00365,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00365,89010000000365,2027-11-09,22.51,28.52,63,30,5,Medical Supply
+MED00366,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00366,89010000000366,2028-01-25,501.13,706.31,168,20,12,Medical Device
+MED00367,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00367,89010000000367,2029-12-20,4.05,5.48,93,30,5,Prescription
+MED00368,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00368,89010000000368,2030-02-08,46.84,64.46,425,25,12,General
+MED00369,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00369,89010000000369,2027-05-08,104.89,161.88,405,20,18,Medical Device
+MED00370,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00370,89010000000370,2027-08-21,19.72,27.48,46,25,5,Medical Supply
+MED00371,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00371,89010000000371,2027-08-13,1.17,1.89,483,10,5,General
+MED00372,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00372,89010000000372,2029-08-01,45.55,70.02,383,25,12,General
+MED00373,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00373,89010000000373,2029-05-02,4.56,7.83,82,50,18,Supplement
+MED00374,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00374,89010000000374,2029-03-06,51.67,61.89,121,15,12,General
+MED00375,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00375,89010000000375,2028-06-23,51.51,62.98,3,10,12,General
+MED00376,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00376,89010000000376,2029-08-09,497.63,672.35,544,25,12,Medical Device
+MED00377,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00377,89010000000377,2028-02-05,6.81,8.65,282,15,12,Prescription
+MED00378,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00378,89010000000378,2027-05-29,3.27,5.6,429,30,18,Supplement
+MED00379,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00379,89010000000379,2028-07-29,2.31,3.18,211,10,5,General
+MED00380,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00380,89010000000380,2027-07-02,71.06,111.07,250,50,18,Personal Care
+MED00381,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00381,89010000000381,2028-06-11,461.69,679.65,57,15,12,Medical Device
+MED00382,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00382,89010000000382,2029-01-06,21.86,33.14,591,30,5,Medical Supply
+MED00383,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00383,89010000000383,2028-12-02,28.85,40.14,146,50,12,General
+MED00384,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00384,89010000000384,2027-07-27,20.16,28.2,570,30,5,Medical Supply
+MED00385,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00385,89010000000385,2030-05-06,36.58,54.5,507,10,12,General
+MED00386,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00386,89010000000386,2030-03-03,4.02,6.56,326,50,18,Supplement
+MED00387,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00387,89010000000387,2028-04-04,3.84,6.69,550,25,18,Supplement
+MED00388,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00388,89010000000388,2029-10-28,45.14,62.26,59,30,12,General
+MED00389,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00389,89010000000389,2027-12-24,4.82,7.86,397,15,18,Supplement
+MED00390,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00390,89010000000390,2029-10-01,12.41,19.93,379,10,12,General
+MED00391,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00391,89010000000391,2028-09-24,1.26,1.82,386,50,5,General
+MED00392,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00392,89010000000392,2028-04-13,12.24,20.11,572,15,12,General
+MED00393,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00393,89010000000393,2028-12-04,73.73,101.51,15,15,18,Hygiene
+MED00394,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00394,89010000000394,2029-11-29,3.15,4.76,248,50,18,Supplement
+MED00395,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00395,89010000000395,2030-04-28,27.86,41.34,329,20,12,General
+MED00396,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00396,89010000000396,2028-12-15,6.17,8.19,267,20,12,Prescription
+MED00397,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00397,89010000000397,2029-11-10,2.98,5.02,327,15,18,Supplement
+MED00398,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00398,89010000000398,2028-06-20,19.3,34.01,149,10,5,Medical Supply
+MED00399,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00399,89010000000399,2029-07-27,18.98,28.73,302,15,5,Medical Supply
+MED00400,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00400,89010000000400,2028-08-09,21.27,32.14,511,30,5,Medical Supply
+MED00401,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00401,89010000000401,2029-12-19,16.96,27.47,502,25,5,Medical Supply
+MED00402,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00402,89010000000402,2028-01-05,35.95,61.73,559,25,12,General
+MED00403,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00403,89010000000403,2030-03-02,1.36,2.13,34,10,5,General
+MED00404,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00404,89010000000404,2029-07-16,2.39,3.77,140,50,5,General
+MED00405,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00405,89010000000405,2028-06-14,2.48,3.69,517,25,5,General
+MED00406,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00406,89010000000406,2029-12-08,70.33,114.17,499,10,18,Personal Care
+MED00407,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00407,89010000000407,2027-04-28,2.42,4.01,542,50,5,General
+MED00408,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00408,89010000000408,2030-01-16,2.32,3.23,440,15,5,General
+MED00409,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00409,89010000000409,2028-07-30,46.42,68.44,196,30,12,General
+MED00410,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00410,89010000000410,2029-06-14,20.52,25.37,80,20,5,Medical Supply
+MED00411,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00411,89010000000411,2028-06-29,31.0,36.81,307,50,12,General
+MED00412,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00412,89010000000412,2027-10-02,1.19,2.04,415,25,5,General
+MED00413,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00413,89010000000413,2028-03-09,2.78,3.71,84,25,5,General
+MED00414,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00414,89010000000414,2030-05-26,73.44,85.21,97,30,18,Hygiene
+MED00415,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00415,89010000000415,2029-11-22,22.62,32.13,277,10,5,Medical Supply
+MED00416,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00416,89010000000416,2030-04-10,16.35,28.3,577,50,5,Medical Supply
+MED00417,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00417,89010000000417,2027-04-26,60.84,98.36,212,30,18,Hygiene
+MED00418,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00418,89010000000418,2027-08-29,4.16,7.29,306,15,18,Supplement
+MED00419,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00419,89010000000419,2030-04-05,4.36,6.54,339,25,18,Supplement
+MED00420,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00420,89010000000420,2030-01-13,11.09,17.24,354,10,12,General
+MED00421,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00421,89010000000421,2029-02-19,10.89,17.43,406,20,12,General
+MED00422,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00422,89010000000422,2029-12-23,15.57,21.86,233,20,5,Medical Supply
+MED00423,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00423,89010000000423,2029-05-11,37.01,52.89,87,30,12,General
+MED00424,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00424,89010000000424,2027-09-09,11.94,19.73,274,15,12,General
+MED00425,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00425,89010000000425,2029-05-30,41.7,55.88,324,20,12,General
+MED00426,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00426,89010000000426,2029-09-20,87.93,137.35,368,20,18,Medical Device
+MED00427,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00427,89010000000427,2029-09-29,32.9,44.44,570,30,12,General
+MED00428,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00428,89010000000428,2029-03-18,12.59,19.73,567,10,12,General
+MED00429,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00429,89010000000429,2027-04-19,3.99,6.45,298,25,18,Supplement
+MED00430,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00430,89010000000430,2028-08-03,424.08,695.63,585,30,12,Medical Device
+MED00431,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00431,89010000000431,2028-09-25,46.05,56.78,308,20,12,General
+MED00432,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00432,89010000000432,2028-10-10,32.67,44.12,431,20,12,General
+MED00433,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00433,89010000000433,2028-08-11,18.98,25.36,507,30,5,Medical Supply
+MED00434,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00434,89010000000434,2028-12-07,44.24,65.41,6,25,12,General
+MED00435,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00435,89010000000435,2029-09-11,71.75,99.22,342,25,18,Hygiene
+MED00436,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00436,89010000000436,2027-12-28,81.96,118.12,307,20,18,Personal Care
+MED00437,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00437,89010000000437,2028-12-27,39.98,50.59,181,25,12,General
+MED00438,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00438,89010000000438,2030-06-16,34.79,57.41,248,20,12,General
+MED00439,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00439,89010000000439,2029-04-10,3.8,8.05,116,30,18,Supplement
+MED00440,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00440,89010000000440,2030-04-24,38.59,59.24,27,50,12,General
+MED00441,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00441,89010000000441,2028-11-10,16.02,20.57,70,25,5,Medical Supply
+MED00442,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00442,89010000000442,2028-08-01,89.16,149.86,258,50,18,Medical Device
+MED00443,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00443,89010000000443,2027-08-23,4.08,7.0,459,30,18,Supplement
+MED00444,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00444,89010000000444,2029-07-28,5.49,7.92,556,10,18,Supplement
+MED00445,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00445,89010000000445,2027-09-15,478.98,691.14,111,15,12,Medical Device
+MED00446,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00446,89010000000446,2027-06-23,83.41,109.99,576,50,18,Personal Care
+MED00447,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00447,89010000000447,2029-08-22,60.1,85.04,108,10,18,Hygiene
+MED00448,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00448,89010000000448,2030-05-10,5.22,8.09,594,50,18,Supplement
+MED00449,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00449,89010000000449,2029-10-28,3.94,6.34,512,15,18,Supplement
+MED00450,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00450,89010000000450,2028-11-19,2.79,5.68,425,10,18,Supplement
+MED00451,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00451,89010000000451,2029-03-07,45.62,59.01,319,20,12,General
+MED00452,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00452,89010000000452,2029-03-07,35.33,55.86,487,10,12,General
+MED00453,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00453,89010000000453,2027-08-09,71.67,82.66,307,10,18,Hygiene
+MED00454,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00454,89010000000454,2027-11-03,62.46,83.98,168,50,18,Hygiene
+MED00455,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00455,89010000000455,2029-01-30,43.31,52.69,573,25,12,General
+MED00456,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00456,89010000000456,2028-04-05,4.26,6.99,190,50,18,Supplement
+MED00457,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00457,89010000000457,2028-05-02,78.58,99.12,460,30,18,Personal Care
+MED00458,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00458,89010000000458,2028-05-19,4.41,5.49,285,50,5,Prescription
+MED00459,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00459,89010000000459,2030-03-28,2.94,5.07,191,20,18,Supplement
+MED00460,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00460,89010000000460,2029-12-21,17.61,24.93,540,50,5,Medical Supply
+MED00461,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00461,89010000000461,2027-11-13,4.45,7.38,356,20,18,Supplement
+MED00462,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00462,89010000000462,2027-09-14,88.3,145.48,137,20,18,Medical Device
+MED00463,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00463,89010000000463,2029-04-27,37.89,57.7,144,30,12,General
+MED00464,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00464,89010000000464,2029-05-18,20.43,31.03,433,15,5,Medical Supply
+MED00465,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00465,89010000000465,2030-05-04,36.94,52.07,170,25,12,General
+MED00466,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00466,89010000000466,2027-07-12,15.32,20.87,367,10,5,Medical Supply
+MED00467,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00467,89010000000467,2030-05-18,4.09,7.5,517,50,18,Supplement
+MED00468,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00468,89010000000468,2029-09-19,29.46,43.57,500,15,12,General
+MED00469,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00469,89010000000469,2028-11-12,26.77,38.89,33,20,12,General
+MED00470,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00470,89010000000470,2030-05-26,15.42,22.95,507,30,5,Medical Supply
+MED00471,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00471,89010000000471,2030-04-10,19.9,22.76,375,30,5,Medical Supply
+MED00472,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00472,89010000000472,2030-04-16,13.88,24.37,223,25,5,Medical Supply
+MED00473,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00473,89010000000473,2028-11-23,27.04,44.62,33,25,12,General
+MED00474,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00474,89010000000474,2029-09-09,11.43,19.52,120,15,12,General
+MED00475,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00475,89010000000475,2029-08-17,5.61,7.61,169,30,12,Prescription
+MED00476,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00476,89010000000476,2027-07-24,4.13,6.3,583,20,5,Prescription
+MED00477,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00477,89010000000477,2029-01-15,39.64,62.6,299,20,12,General
+MED00478,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00478,89010000000478,2027-10-06,5.65,9.18,138,25,18,Supplement
+MED00479,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00479,89010000000479,2027-12-21,48.5,68.64,255,15,12,General
+MED00480,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00480,89010000000480,2029-12-21,4.23,7.4,145,30,18,Supplement
+MED00481,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00481,89010000000481,2029-10-05,4.39,7.65,77,50,18,Supplement
+MED00482,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00482,89010000000482,2030-02-12,4.54,6.95,284,50,18,Supplement
+MED00483,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00483,89010000000483,2029-01-23,39.1,57.81,595,10,12,General
+MED00484,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00484,89010000000484,2029-10-18,13.19,17.99,366,10,12,General
+MED00485,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00485,89010000000485,2028-05-31,31.38,46.6,506,20,12,General
+MED00486,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00486,89010000000486,2027-12-17,493.68,785.35,579,25,12,Medical Device
+MED00487,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00487,89010000000487,2027-06-27,1.32,2.03,101,50,5,General
+MED00488,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00488,89010000000488,2028-02-11,2.7,5.7,451,25,18,Supplement
+MED00489,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00489,89010000000489,2027-12-20,4.47,6.71,309,15,5,Prescription
+MED00490,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00490,89010000000490,2029-04-01,11.92,20.27,256,10,12,General
+MED00491,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00491,89010000000491,2027-07-09,37.1,59.12,405,50,12,General
+MED00492,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00492,89010000000492,2029-08-20,25.87,38.13,93,50,12,General
+MED00493,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00493,89010000000493,2027-12-21,12.84,16.24,231,30,12,General
+MED00494,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00494,89010000000494,2027-11-26,60.65,81.68,432,50,18,Hygiene
+MED00495,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00495,89010000000495,2027-09-23,3.91,7.84,104,10,18,Supplement
+MED00496,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00496,89010000000496,2029-05-16,51.67,58.01,136,50,12,General
+MED00497,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00497,89010000000497,2030-05-21,5.31,8.08,8,30,18,Supplement
+MED00498,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00498,89010000000498,2028-01-29,4.29,6.69,421,30,5,Prescription
+MED00499,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00499,89010000000499,2027-10-16,12.57,17.93,143,10,12,General
+MED00500,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00500,89010000000500,2028-12-28,31.02,44.21,143,15,12,General
+MED00501,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00501,89010000000501,2028-10-28,503.53,665.0,27,50,12,Medical Device
+MED00502,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00502,89010000000502,2030-01-31,77.84,116.77,193,50,18,Personal Care
+MED00503,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00503,89010000000503,2030-01-01,26.89,42.38,395,10,12,General
+MED00504,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00504,89010000000504,2030-03-10,13.6,16.79,12,20,12,General
+MED00505,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00505,89010000000505,2029-08-02,21.41,32.72,374,30,5,Medical Supply
+MED00506,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00506,89010000000506,2027-04-28,11.59,16.38,69,10,12,General
+MED00507,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00507,89010000000507,2029-06-17,1.27,2.05,518,20,5,General
+MED00508,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00508,89010000000508,2029-08-08,33.92,49.65,411,10,12,General
+MED00509,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00509,89010000000509,2028-10-13,41.39,70.07,85,20,12,General
+MED00510,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00510,89010000000510,2030-03-27,47.1,67.63,334,25,12,General
+MED00511,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00511,89010000000511,2028-12-19,13.66,17.27,447,50,12,General
+MED00512,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00512,89010000000512,2027-09-17,28.37,42.09,444,10,12,General
+MED00513,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00513,89010000000513,2028-03-18,102.31,160.23,122,10,18,Medical Device
+MED00514,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00514,89010000000514,2030-01-04,39.11,60.81,355,30,12,General
+MED00515,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00515,89010000000515,2028-02-29,19.57,27.96,380,15,5,Medical Supply
+MED00516,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00516,89010000000516,2027-05-24,2.9,4.58,343,25,18,Supplement
+MED00517,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00517,89010000000517,2027-08-29,20.55,27.42,508,25,5,Medical Supply
+MED00518,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00518,89010000000518,2028-02-29,19.28,27.77,376,15,5,Medical Supply
+MED00519,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00519,89010000000519,2027-11-16,20.54,27.33,233,50,5,Medical Supply
+MED00520,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00520,89010000000520,2028-08-06,2.48,3.96,47,25,5,General
+MED00521,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00521,89010000000521,2027-06-05,41.24,55.27,566,50,12,General
+MED00522,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00522,89010000000522,2028-08-14,63.7,98.48,426,50,18,Hygiene
+MED00523,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00523,89010000000523,2029-04-26,21.37,27.4,122,30,5,Medical Supply
+MED00524,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00524,89010000000524,2030-02-13,25.68,40.65,47,25,12,General
+MED00525,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00525,89010000000525,2028-12-20,98.64,134.4,335,10,18,Medical Device
+MED00526,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00526,89010000000526,2028-11-11,4.34,5.76,577,20,5,Prescription
+MED00527,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00527,89010000000527,2029-12-29,6.75,8.72,200,50,12,Prescription
+MED00528,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00528,89010000000528,2028-01-27,25.37,41.42,6,25,12,General
+MED00529,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00529,89010000000529,2029-02-08,2.49,3.8,1,50,5,General
+MED00530,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00530,89010000000530,2027-10-23,108.85,149.74,210,30,18,Medical Device
+MED00531,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00531,89010000000531,2028-01-10,1.09,1.92,286,10,5,General
+MED00532,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00532,89010000000532,2029-07-17,5.72,7.37,381,25,18,Supplement
+MED00533,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00533,89010000000533,2030-01-23,3.31,4.59,136,50,18,Supplement
+MED00534,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00534,89010000000534,2027-07-30,22.82,28.78,445,50,5,Medical Supply
+MED00535,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00535,89010000000535,2028-12-29,19.94,24.54,402,50,5,Medical Supply
+MED00536,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00536,89010000000536,2028-10-01,17.04,20.55,239,10,5,Medical Supply
+MED00537,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00537,89010000000537,2027-11-03,18.82,30.5,159,10,5,Medical Supply
+MED00538,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00538,89010000000538,2027-11-27,36.52,45.69,548,20,12,General
+MED00539,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00539,89010000000539,2029-10-28,87.65,164.18,271,10,18,Medical Device
+MED00540,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00540,89010000000540,2027-06-15,89.02,160.59,220,20,18,Medical Device
+MED00541,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00541,89010000000541,2029-06-13,6.42,7.72,525,10,12,Prescription
+MED00542,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00542,89010000000542,2027-05-27,39.48,57.06,414,25,12,General
+MED00543,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00543,89010000000543,2029-10-26,2.79,4.58,104,15,18,Supplement
+MED00544,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00544,89010000000544,2027-12-17,27.81,42.3,202,25,12,General
+MED00545,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00545,89010000000545,2028-09-05,13.79,17.09,76,10,12,General
+MED00546,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00546,89010000000546,2027-12-13,13.96,24.98,94,20,5,Medical Supply
+MED00547,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00547,89010000000547,2028-03-03,1.33,2.0,587,25,5,General
+MED00548,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00548,89010000000548,2029-05-16,2.47,3.94,436,15,5,General
+MED00549,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00549,89010000000549,2028-10-18,16.36,26.37,456,15,5,Medical Supply
+MED00550,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00550,89010000000550,2028-11-18,31.38,40.79,510,25,12,General
+MED00551,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00551,89010000000551,2028-10-17,12.06,19.09,392,15,12,General
+MED00552,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00552,89010000000552,2028-08-16,5.74,8.76,556,10,18,Supplement
+MED00553,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00553,89010000000553,2029-12-01,5.92,8.33,557,25,12,Prescription
+MED00554,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00554,89010000000554,2029-05-28,58.92,93.39,276,15,18,Hygiene
+MED00555,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00555,89010000000555,2028-10-20,2.58,3.82,59,25,5,General
+MED00556,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00556,89010000000556,2028-02-14,29.8,38.67,102,15,12,General
+MED00557,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00557,89010000000557,2028-06-16,1.19,2.22,589,25,5,General
+MED00558,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00558,89010000000558,2028-03-19,37.22,59.65,242,30,12,General
+MED00559,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00559,89010000000559,2027-05-21,6.25,8.33,360,30,12,Prescription
+MED00560,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00560,89010000000560,2029-12-27,3.78,5.46,555,20,5,Prescription
+MED00561,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00561,89010000000561,2028-07-13,1.24,1.8,224,10,5,General
+MED00562,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00562,89010000000562,2028-05-10,84.18,124.27,133,20,18,Personal Care
+MED00563,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00563,89010000000563,2027-07-24,68.03,100.51,22,15,18,Hygiene
+MED00564,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00564,89010000000564,2030-03-06,2.98,5.68,373,10,18,Supplement
+MED00565,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00565,89010000000565,2027-10-17,3.92,8.01,344,20,18,Supplement
+MED00566,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00566,89010000000566,2029-12-16,34.46,49.94,324,15,12,General
+MED00567,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00567,89010000000567,2029-03-24,81.68,103.82,228,50,18,Personal Care
+MED00568,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00568,89010000000568,2028-11-17,102.81,169.44,130,15,18,Medical Device
+MED00569,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00569,89010000000569,2029-06-03,18.91,29.39,581,10,5,Medical Supply
+MED00570,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00570,89010000000570,2028-06-19,88.47,102.87,579,10,18,Personal Care
+MED00571,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00571,89010000000571,2028-07-24,11.3,20.18,355,20,12,General
+MED00572,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00572,89010000000572,2029-02-09,11.6,17.32,457,10,12,General
+MED00573,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00573,89010000000573,2029-03-11,12.96,16.42,262,10,12,General
+MED00574,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00574,89010000000574,2029-07-31,15.35,21.88,170,25,5,Medical Supply
+MED00575,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00575,89010000000575,2029-05-01,493.73,730.12,103,25,12,Medical Device
+MED00576,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00576,89010000000576,2028-02-21,30.79,36.33,462,10,12,General
+MED00577,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00577,89010000000577,2029-01-05,2.3,3.3,267,10,5,General
+MED00578,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00578,89010000000578,2028-02-17,4.54,8.01,76,30,18,Supplement
+MED00579,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00579,89010000000579,2029-12-07,73.81,83.77,31,25,18,Hygiene
+MED00580,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00580,89010000000580,2028-02-09,31.45,54.89,54,10,12,General
+MED00581,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00581,89010000000581,2030-05-02,34.08,46.77,553,20,12,General
+MED00582,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00582,89010000000582,2027-07-04,3.11,5.11,402,30,18,Supplement
+MED00583,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00583,89010000000583,2029-04-01,1.11,2.21,3,25,5,General
+MED00584,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00584,89010000000584,2029-12-02,70.7,103.7,204,10,18,Personal Care
+MED00585,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00585,89010000000585,2027-09-08,92.82,148.91,484,10,18,Medical Device
+MED00586,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00586,89010000000586,2028-09-17,36.26,49.2,93,50,12,General
+MED00587,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00587,89010000000587,2029-04-19,3.64,7.07,191,25,18,Supplement
+MED00588,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00588,89010000000588,2028-06-30,16.48,27.2,275,30,5,Medical Supply
+MED00589,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00589,89010000000589,2027-09-16,3.01,5.45,352,30,18,Supplement
+MED00590,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00590,89010000000590,2030-05-01,30.93,40.19,62,25,12,General
+MED00591,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00591,89010000000591,2029-11-21,458.58,642.9,586,15,12,Medical Device
+MED00592,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00592,89010000000592,2030-01-16,1.32,2.14,584,30,5,General
+MED00593,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00593,89010000000593,2028-01-20,73.57,126.07,123,25,18,Personal Care
+MED00594,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00594,89010000000594,2028-04-22,4.02,6.88,129,10,5,Prescription
+MED00595,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00595,89010000000595,2028-05-11,30.86,54.13,151,30,12,General
+MED00596,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00596,89010000000596,2027-09-19,11.99,17.67,397,30,12,General
+MED00597,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00597,89010000000597,2030-02-21,19.74,26.39,469,10,5,Medical Supply
+MED00598,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00598,89010000000598,2029-07-31,4.69,8.33,115,25,18,Supplement
+MED00599,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00599,89010000000599,2027-10-16,21.9,32.89,108,30,5,Medical Supply
+MED00600,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00600,89010000000600,2029-02-26,448.09,713.96,420,20,12,Medical Device
+MED00601,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00601,89010000000601,2029-11-17,75.57,102.96,38,15,18,Personal Care
+MED00602,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00602,89010000000602,2029-06-24,87.55,108.12,39,25,18,Personal Care
+MED00603,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00603,89010000000603,2027-07-03,31.48,36.2,486,20,12,General
+MED00604,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00604,89010000000604,2028-12-20,105.88,159.61,287,25,18,Medical Device
+MED00605,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00605,89010000000605,2027-12-25,28.3,44.26,307,50,12,General
+MED00606,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00606,89010000000606,2029-07-25,18.19,28.21,91,15,5,Medical Supply
+MED00607,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00607,89010000000607,2029-12-11,35.37,49.38,528,20,12,General
+MED00608,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00608,89010000000608,2027-08-06,39.01,51.37,318,50,12,General
+MED00609,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00609,89010000000609,2030-06-01,4.74,8.87,29,15,18,Supplement
+MED00610,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00610,89010000000610,2028-08-16,1.1,1.98,33,25,5,General
+MED00611,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00611,89010000000611,2028-10-06,4.11,6.35,377,25,5,Prescription
+MED00612,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00612,89010000000612,2027-05-26,3.07,5.06,247,20,18,Supplement
+MED00613,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00613,89010000000613,2030-04-27,32.93,58.43,358,20,12,General
+MED00614,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00614,89010000000614,2028-10-28,10.95,20.04,28,25,12,General
+MED00615,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00615,89010000000615,2028-06-20,3.81,6.38,230,50,5,Prescription
+MED00616,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00616,89010000000616,2027-05-05,5.64,8.49,9,25,18,Supplement
+MED00617,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00617,89010000000617,2027-04-11,82.06,124.93,229,20,18,Personal Care
+MED00618,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00618,89010000000618,2029-08-08,18.27,23.86,385,20,5,Medical Supply
+MED00619,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00619,89010000000619,2030-02-23,87.93,153.15,406,30,18,Medical Device
+MED00620,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00620,89010000000620,2030-05-17,6.43,8.16,289,20,12,Prescription
+MED00621,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00621,89010000000621,2028-10-11,62.74,95.92,332,20,18,Hygiene
+MED00622,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00622,89010000000622,2028-04-13,103.68,167.61,153,30,18,Medical Device
+MED00623,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00623,89010000000623,2029-06-29,72.93,99.7,327,50,18,Personal Care
+MED00624,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00624,89010000000624,2028-11-19,35.04,56.38,265,25,12,General
+MED00625,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00625,89010000000625,2030-06-08,21.63,28.67,194,20,5,Medical Supply
+MED00626,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00626,89010000000626,2029-11-23,438.77,658.81,367,30,12,Medical Device
+MED00627,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00627,89010000000627,2028-03-29,457.96,758.58,300,10,12,Medical Device
+MED00628,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00628,89010000000628,2028-04-02,415.05,691.19,343,50,12,Medical Device
+MED00629,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00629,89010000000629,2029-08-02,91.69,145.05,339,20,18,Medical Device
+MED00630,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00630,89010000000630,2029-11-12,3.14,5.68,54,50,18,Supplement
+MED00631,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00631,89010000000631,2029-11-16,11.16,19.26,199,30,12,General
+MED00632,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00632,89010000000632,2028-11-25,5.59,7.5,423,10,18,Supplement
+MED00633,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00633,89010000000633,2029-02-23,4.49,6.88,419,30,5,Prescription
+MED00634,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00634,89010000000634,2028-12-31,45.99,65.58,184,10,12,General
+MED00635,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00635,89010000000635,2028-12-25,38.49,52.38,59,10,12,General
+MED00636,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00636,89010000000636,2030-06-17,41.66,60.22,162,25,12,General
+MED00637,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00637,89010000000637,2029-08-29,45.33,63.2,439,25,12,General
+MED00638,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00638,89010000000638,2027-06-10,2.71,3.98,546,15,5,General
+MED00639,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00639,89010000000639,2030-03-16,69.5,94.04,195,10,18,Hygiene
+MED00640,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00640,89010000000640,2028-06-30,26.1,39.84,352,20,12,General
+MED00641,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00641,89010000000641,2028-12-10,22.12,29.24,171,10,5,Medical Supply
+MED00642,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00642,89010000000642,2029-10-13,97.95,150.25,532,30,18,Medical Device
+MED00643,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00643,89010000000643,2029-02-23,48.94,58.36,501,20,12,General
+MED00644,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00644,89010000000644,2027-05-03,4.33,6.53,233,15,18,Supplement
+MED00645,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00645,89010000000645,2030-01-21,2.48,3.72,173,10,5,General
+MED00646,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00646,89010000000646,2029-05-01,1.27,2.1,261,30,5,General
+MED00647,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00647,89010000000647,2027-11-01,1.29,2.01,20,10,5,General
+MED00648,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00648,89010000000648,2027-12-03,4.07,6.57,560,20,18,Supplement
+MED00649,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00649,89010000000649,2028-11-30,2.31,3.61,430,50,5,General
+MED00650,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00650,89010000000650,2027-12-30,80.18,115.99,428,10,18,Personal Care
+MED00651,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00651,89010000000651,2027-11-13,90.22,141.54,108,25,18,Medical Device
+MED00652,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00652,89010000000652,2030-02-28,19.37,24.35,206,20,5,Medical Supply
+MED00653,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00653,89010000000653,2030-04-20,1.29,2.04,508,15,5,General
+MED00654,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00654,89010000000654,2027-03-30,25.82,37.1,13,50,12,General
+MED00655,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00655,89010000000655,2029-12-30,21.9,27.56,152,10,5,Medical Supply
+MED00656,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00656,89010000000656,2028-08-30,3.44,4.87,236,25,18,Supplement
+MED00657,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00657,89010000000657,2027-07-05,16.78,24.49,102,15,5,Medical Supply
+MED00658,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00658,89010000000658,2028-12-24,5.57,8.9,436,50,12,Prescription
+MED00659,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00659,89010000000659,2027-04-13,1.27,1.96,141,50,5,General
+MED00660,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00660,89010000000660,2028-09-24,16.56,20.81,95,20,5,Medical Supply
+MED00661,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00661,89010000000661,2029-06-21,4.44,7.51,467,20,18,Supplement
+MED00662,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00662,89010000000662,2029-08-04,32.66,56.24,170,10,12,General
+MED00663,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00663,89010000000663,2027-10-23,38.79,57.32,426,30,12,General
+MED00664,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00664,89010000000664,2028-03-30,15.79,24.54,388,20,5,Medical Supply
+MED00665,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00665,89010000000665,2029-12-08,50.49,62.63,499,10,12,General
+MED00666,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00666,89010000000666,2028-09-10,12.91,19.25,321,10,12,General
+MED00667,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00667,89010000000667,2030-05-25,22.37,30.89,229,50,5,Medical Supply
+MED00668,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00668,89010000000668,2027-10-06,84.37,112.25,443,50,18,Personal Care
+MED00669,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00669,89010000000669,2028-01-23,3.65,7.43,571,30,18,Supplement
+MED00670,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00670,89010000000670,2030-01-23,42.46,50.53,480,25,12,General
+MED00671,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00671,89010000000671,2029-01-09,39.99,47.45,246,20,12,General
+MED00672,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00672,89010000000672,2030-04-25,30.92,36.79,387,25,12,General
+MED00673,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00673,89010000000673,2030-06-10,16.71,22.26,458,10,5,Medical Supply
+MED00674,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00674,89010000000674,2030-01-06,3.0,4.54,18,10,18,Supplement
+MED00675,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00675,89010000000675,2027-03-25,513.36,740.51,93,30,12,Medical Device
+MED00676,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00676,89010000000676,2030-05-19,5.34,9.1,211,50,18,Supplement
+MED00677,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00677,89010000000677,2027-07-14,5.9,8.73,228,25,12,Prescription
+MED00678,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00678,89010000000678,2029-11-17,79.02,101.68,372,50,18,Personal Care
+MED00679,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00679,89010000000679,2027-03-29,31.01,45.64,349,20,12,General
+MED00680,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00680,89010000000680,2030-04-19,102.17,135.81,534,20,18,Medical Device
+MED00681,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00681,89010000000681,2029-12-27,41.25,55.13,143,50,12,General
+MED00682,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00682,89010000000682,2028-04-29,20.39,24.96,192,10,5,Medical Supply
+MED00683,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00683,89010000000683,2028-04-18,16.34,20.06,346,10,5,Medical Supply
+MED00684,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00684,89010000000684,2027-12-02,21.29,34.17,461,25,5,Medical Supply
+MED00685,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00685,89010000000685,2030-01-09,48.78,64.38,4,30,12,General
+MED00686,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00686,89010000000686,2029-12-08,34.33,45.28,520,15,12,General
+MED00687,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00687,89010000000687,2027-10-23,47.26,69.48,396,50,12,General
+MED00688,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00688,89010000000688,2029-05-20,5.64,8.72,428,30,18,Supplement
+MED00689,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00689,89010000000689,2029-06-16,18.24,23.33,351,20,5,Medical Supply
+MED00690,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00690,89010000000690,2030-02-06,33.18,46.97,306,50,12,General
+MED00691,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00691,89010000000691,2028-06-12,475.22,679.88,205,15,12,Medical Device
+MED00692,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00692,89010000000692,2027-12-21,6.21,8.47,182,30,12,Prescription
+MED00693,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00693,89010000000693,2029-03-15,3.14,5.68,575,25,18,Supplement
+MED00694,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00694,89010000000694,2030-03-22,35.27,49.47,292,25,12,General
+MED00695,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00695,89010000000695,2029-05-13,2.67,3.32,148,10,5,General
+MED00696,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00696,89010000000696,2028-10-31,42.17,59.0,256,15,12,General
+MED00697,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00697,89010000000697,2028-05-15,94.02,150.96,554,10,18,Medical Device
+MED00698,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00698,89010000000698,2030-05-18,82.82,109.69,229,50,18,Personal Care
+MED00699,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00699,89010000000699,2028-11-03,4.98,9.11,48,25,18,Supplement
+MED00700,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00700,89010000000700,2030-04-28,70.58,84.62,55,10,18,Hygiene
+MED00701,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00701,89010000000701,2028-06-28,15.55,23.12,376,30,5,Medical Supply
+MED00702,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00702,89010000000702,2028-11-16,4.58,5.51,459,15,5,Prescription
+MED00703,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00703,89010000000703,2030-02-09,34.59,53.34,122,25,12,General
+MED00704,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00704,89010000000704,2027-12-16,20.01,22.54,164,30,5,Medical Supply
+MED00705,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00705,89010000000705,2028-02-05,16.98,23.08,40,15,5,Medical Supply
+MED00706,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00706,89010000000706,2028-11-30,80.93,101.0,502,30,18,Personal Care
+MED00707,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00707,89010000000707,2030-03-05,66.96,97.59,225,15,18,Hygiene
+MED00708,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00708,89010000000708,2029-07-23,38.03,54.3,556,30,12,General
+MED00709,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00709,89010000000709,2029-02-01,3.89,6.83,339,20,5,Prescription
+MED00710,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00710,89010000000710,2030-03-15,86.26,125.98,486,30,18,Personal Care
+MED00711,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00711,89010000000711,2027-11-14,2.4,3.71,354,25,5,General
+MED00712,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00712,89010000000712,2028-08-05,87.47,109.49,40,50,18,Personal Care
+MED00713,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00713,89010000000713,2029-05-23,3.24,4.53,262,30,18,Supplement
+MED00714,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00714,89010000000714,2029-04-30,5.06,7.29,526,30,18,Supplement
+MED00715,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00715,89010000000715,2029-01-09,4.55,5.65,526,10,5,Prescription
+MED00716,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00716,89010000000716,2030-03-21,412.37,746.24,7,50,12,Medical Device
+MED00717,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00717,89010000000717,2029-08-09,4.14,6.45,106,15,5,Prescription
+MED00718,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00718,89010000000718,2027-08-19,32.47,47.18,157,10,12,General
+MED00719,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00719,89010000000719,2027-08-22,13.18,18.71,55,15,12,General
+MED00720,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00720,89010000000720,2028-07-03,19.94,31.73,264,25,5,Medical Supply
+MED00721,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00721,89010000000721,2028-12-31,34.19,49.62,17,25,12,General
+MED00722,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00722,89010000000722,2027-08-01,83.87,101.0,599,10,18,Personal Care
+MED00723,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00723,89010000000723,2027-10-28,4.88,7.37,296,50,18,Supplement
+MED00724,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00724,89010000000724,2029-05-14,13.62,20.66,404,50,5,Medical Supply
+MED00725,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00725,89010000000725,2027-12-29,27.26,42.34,400,30,12,General
+MED00726,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00726,89010000000726,2029-04-27,106.28,139.37,11,30,18,Medical Device
+MED00727,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00727,89010000000727,2027-04-04,1.2,2.07,586,30,5,General
+MED00728,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00728,89010000000728,2028-12-08,13.02,19.47,215,50,12,General
+MED00729,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00729,89010000000729,2029-07-17,3.76,5.73,524,15,5,Prescription
+MED00730,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00730,89010000000730,2028-04-25,19.22,26.05,117,15,5,Medical Supply
+MED00731,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00731,89010000000731,2030-04-22,1.24,1.95,472,50,5,General
+MED00732,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00732,89010000000732,2028-08-19,12.98,18.39,100,15,12,General
+MED00733,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00733,89010000000733,2029-03-25,69.15,82.33,131,50,18,Hygiene
+MED00734,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00734,89010000000734,2027-08-14,79.67,108.03,198,20,18,Personal Care
+MED00735,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00735,89010000000735,2028-01-31,94.16,145.88,579,30,18,Medical Device
+MED00736,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00736,89010000000736,2028-03-04,30.77,45.86,4,20,12,General
+MED00737,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00737,89010000000737,2028-10-11,34.24,47.18,368,15,12,General
+MED00738,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00738,89010000000738,2029-10-27,38.28,53.13,456,20,12,General
+MED00739,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00739,89010000000739,2028-03-18,3.34,4.68,83,20,18,Supplement
+MED00740,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00740,89010000000740,2028-04-30,504.71,642.46,269,50,12,Medical Device
+MED00741,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00741,89010000000741,2027-05-02,10.89,18.82,519,50,12,General
+MED00742,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00742,89010000000742,2028-06-02,3.86,7.86,37,30,18,Supplement
+MED00743,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00743,89010000000743,2029-11-15,449.16,784.88,152,20,12,Medical Device
+MED00744,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00744,89010000000744,2028-11-09,20.51,27.68,137,25,5,Medical Supply
+MED00745,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00745,89010000000745,2030-01-16,5.76,9.13,10,50,12,Prescription
+MED00746,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00746,89010000000746,2028-02-27,78.9,103.93,526,15,18,Personal Care
+MED00747,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00747,89010000000747,2028-01-18,18.2,32.71,495,20,5,Medical Supply
+MED00748,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00748,89010000000748,2027-07-31,26.84,42.69,270,20,12,General
+MED00749,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00749,89010000000749,2029-04-02,5.65,8.96,397,25,18,Supplement
+MED00750,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00750,89010000000750,2029-01-16,1.37,2.12,105,50,5,General
+MED00751,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00751,89010000000751,2028-09-14,18.77,24.85,592,30,5,Medical Supply
+MED00752,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00752,89010000000752,2029-04-11,3.85,8.0,79,30,18,Supplement
+MED00753,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00753,89010000000753,2030-02-14,30.92,39.45,415,20,12,General
+MED00754,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00754,89010000000754,2027-04-07,35.35,49.79,513,15,12,General
+MED00755,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00755,89010000000755,2028-10-20,4.73,7.92,216,15,18,Supplement
+MED00756,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00756,89010000000756,2028-07-08,3.24,5.1,424,20,18,Supplement
+MED00757,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00757,89010000000757,2029-11-30,32.91,57.63,215,30,12,General
+MED00758,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00758,89010000000758,2028-08-05,2.61,3.29,44,15,5,General
+MED00759,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00759,89010000000759,2027-06-13,4.57,7.72,586,15,18,Supplement
+MED00760,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00760,89010000000760,2030-02-15,43.41,58.27,415,30,12,General
+MED00761,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00761,89010000000761,2027-09-16,99.9,151.66,221,25,18,Medical Device
+MED00762,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00762,89010000000762,2028-03-08,36.76,57.13,224,25,12,General
+MED00763,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00763,89010000000763,2030-02-03,41.08,54.21,270,15,12,General
+MED00764,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00764,89010000000764,2027-08-12,14.95,20.4,235,25,5,Medical Supply
+MED00765,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00765,89010000000765,2030-02-27,4.02,5.62,516,50,5,Prescription
+MED00766,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00766,89010000000766,2028-03-22,3.15,5.6,487,30,18,Supplement
+MED00767,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00767,89010000000767,2030-01-18,459.25,651.87,120,10,12,Medical Device
+MED00768,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00768,89010000000768,2030-04-02,82.86,113.36,1,50,18,Personal Care
+MED00769,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00769,89010000000769,2027-06-21,5.74,8.8,542,25,12,Prescription
+MED00770,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00770,89010000000770,2029-03-11,4.03,6.75,589,10,18,Supplement
+MED00771,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00771,89010000000771,2027-09-12,31.34,40.09,290,30,12,General
+MED00772,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00772,89010000000772,2027-04-05,4.12,6.18,7,30,5,Prescription
+MED00773,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00773,89010000000773,2028-05-18,3.96,6.57,323,25,18,Supplement
+MED00774,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00774,89010000000774,2028-08-25,20.12,29.74,267,30,5,Medical Supply
+MED00775,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00775,89010000000775,2029-06-15,18.68,25.98,208,25,5,Medical Supply
+MED00776,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00776,89010000000776,2029-04-21,38.8,63.09,572,30,12,General
+MED00777,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00777,89010000000777,2029-02-27,18.69,33.48,407,50,5,Medical Supply
+MED00778,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00778,89010000000778,2028-07-07,3.41,4.63,457,50,18,Supplement
+MED00779,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00779,89010000000779,2029-06-22,5.27,8.57,346,30,18,Supplement
+MED00780,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00780,89010000000780,2028-02-17,1.08,1.85,398,50,5,General
+MED00781,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00781,89010000000781,2029-11-14,41.22,59.24,445,10,12,General
+MED00782,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00782,89010000000782,2027-06-10,12.64,18.54,393,25,12,General
+MED00783,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00783,89010000000783,2027-07-20,79.84,99.29,179,50,18,Personal Care
+MED00784,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00784,89010000000784,2028-10-30,5.48,8.22,199,10,18,Supplement
+MED00785,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00785,89010000000785,2028-03-06,26.87,36.0,36,20,12,General
+MED00786,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00786,89010000000786,2027-09-18,37.55,54.93,282,25,12,General
+MED00787,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00787,89010000000787,2028-05-08,21.68,27.51,530,10,5,Medical Supply
+MED00788,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00788,89010000000788,2030-04-23,13.29,20.32,291,50,12,General
+MED00789,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00789,89010000000789,2029-03-05,6.31,7.59,283,15,12,Prescription
+MED00790,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00790,89010000000790,2030-06-14,3.78,7.19,4,20,18,Supplement
+MED00791,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00791,89010000000791,2027-08-20,443.25,649.55,515,20,12,Medical Device
+MED00792,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00792,89010000000792,2028-09-02,4.81,8.09,550,30,18,Supplement
+MED00793,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00793,89010000000793,2030-05-21,4.36,7.98,495,15,18,Supplement
+MED00794,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00794,89010000000794,2029-10-23,15.31,21.22,600,10,5,Medical Supply
+MED00795,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00795,89010000000795,2028-06-18,4.01,6.92,235,20,18,Supplement
+MED00796,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00796,89010000000796,2027-04-13,437.32,698.81,269,15,12,Medical Device
+MED00797,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00797,89010000000797,2027-08-27,66.24,87.97,567,15,18,Hygiene
+MED00798,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00798,89010000000798,2028-09-26,21.42,33.82,187,50,5,Medical Supply
+MED00799,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00799,89010000000799,2028-05-06,33.62,50.25,240,50,12,General
+MED00800,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00800,89010000000800,2028-05-13,27.69,43.79,255,30,12,General
+MED00801,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00801,89010000000801,2027-09-01,2.7,5.57,504,30,18,Supplement
+MED00802,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00802,89010000000802,2029-12-06,1.17,2.25,380,30,5,General
+MED00803,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00803,89010000000803,2028-10-07,22.92,33.87,502,15,5,Medical Supply
+MED00804,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00804,89010000000804,2029-06-16,16.78,25.79,227,30,5,Medical Supply
+MED00805,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00805,89010000000805,2029-11-28,32.82,47.92,553,10,12,General
+MED00806,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00806,89010000000806,2029-10-16,39.12,53.84,123,50,12,General
+MED00807,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00807,89010000000807,2027-04-18,2.61,3.43,215,25,5,General
+MED00808,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00808,89010000000808,2028-09-06,75.33,106.41,191,30,18,Personal Care
+MED00809,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00809,89010000000809,2029-02-24,79.93,104.79,374,15,18,Personal Care
+MED00810,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00810,89010000000810,2029-04-10,6.08,8.34,410,20,12,Prescription
+MED00811,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00811,89010000000811,2028-07-05,19.35,28.77,102,50,5,Medical Supply
+MED00812,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00812,89010000000812,2029-05-13,35.2,52.06,200,15,12,General
+MED00813,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00813,89010000000813,2027-04-13,35.87,59.74,180,25,12,General
+MED00814,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00814,89010000000814,2030-03-22,4.88,8.32,323,25,18,Supplement
+MED00815,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00815,89010000000815,2027-06-30,21.45,27.45,407,10,5,Medical Supply
+MED00816,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00816,89010000000816,2029-11-24,19.55,24.12,98,25,5,Medical Supply
+MED00817,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00817,89010000000817,2030-05-15,5.92,8.02,570,20,12,Prescription
+MED00818,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00818,89010000000818,2028-05-05,6.37,8.28,590,30,12,Prescription
+MED00819,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00819,89010000000819,2029-03-21,97.62,162.96,332,50,18,Medical Device
+MED00820,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00820,89010000000820,2027-09-01,14.57,23.27,390,30,5,Medical Supply
+MED00821,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00821,89010000000821,2028-03-02,47.6,64.66,345,25,12,General
+MED00822,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00822,89010000000822,2027-09-03,11.48,17.63,165,20,12,General
+MED00823,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00823,89010000000823,2028-09-22,106.58,163.19,404,20,18,Medical Device
+MED00824,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00824,89010000000824,2030-02-23,5.65,8.91,461,25,12,Prescription
+MED00825,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00825,89010000000825,2028-07-17,48.38,57.04,257,50,12,General
+MED00826,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00826,89010000000826,2029-06-15,34.81,61.58,105,10,12,General
+MED00827,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00827,89010000000827,2027-07-13,463.95,803.15,26,25,12,Medical Device
+MED00828,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00828,89010000000828,2028-09-12,3.19,5.61,159,10,18,Supplement
+MED00829,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00829,89010000000829,2028-07-06,92.25,157.44,253,50,18,Medical Device
+MED00830,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00830,89010000000830,2030-03-07,40.9,61.33,174,10,12,General
+MED00831,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00831,89010000000831,2029-11-24,73.69,92.31,478,30,18,Hygiene
+MED00832,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00832,89010000000832,2030-04-02,47.22,65.58,181,30,12,General
+MED00833,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00833,89010000000833,2029-08-31,21.2,29.32,536,50,5,Medical Supply
+MED00834,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00834,89010000000834,2029-12-05,6.61,8.08,552,15,12,Prescription
+MED00835,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00835,89010000000835,2029-07-16,5.86,7.2,266,15,12,Prescription
+MED00836,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00836,89010000000836,2029-02-26,46.52,66.46,293,25,12,General
+MED00837,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00837,89010000000837,2029-11-26,38.2,57.17,306,10,12,General
+MED00838,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00838,89010000000838,2028-07-10,77.49,110.32,7,30,18,Personal Care
+MED00839,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00839,89010000000839,2029-09-05,423.37,757.91,404,15,12,Medical Device
+MED00840,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00840,89010000000840,2029-05-07,3.68,7.39,225,20,18,Supplement
+MED00841,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00841,89010000000841,2028-10-01,5.43,8.82,291,50,18,Supplement
+MED00842,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00842,89010000000842,2028-04-13,29.89,44.52,70,15,12,General
+MED00843,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00843,89010000000843,2029-10-07,15.84,20.83,278,50,5,Medical Supply
+MED00844,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00844,89010000000844,2028-01-30,2.26,4.0,50,30,5,General
+MED00845,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00845,89010000000845,2028-09-26,95.91,134.41,128,50,18,Medical Device
+MED00846,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00846,89010000000846,2028-01-27,11.45,18.09,15,25,12,General
+MED00847,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00847,89010000000847,2029-04-23,38.42,51.09,474,50,12,General
+MED00848,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00848,89010000000848,2027-07-17,41.3,63.09,272,25,12,General
+MED00849,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00849,89010000000849,2028-08-18,3.72,6.55,390,10,5,Prescription
+MED00850,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00850,89010000000850,2029-05-21,30.36,36.34,453,15,12,General
+MED00851,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00851,89010000000851,2027-10-03,17.18,22.4,533,50,5,Medical Supply
+MED00852,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00852,89010000000852,2029-01-14,102.8,161.84,162,50,18,Medical Device
+MED00853,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00853,89010000000853,2030-02-23,459.14,681.32,125,20,12,Medical Device
+MED00854,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00854,89010000000854,2027-07-09,5.75,8.07,223,10,12,Prescription
+MED00855,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00855,89010000000855,2028-03-01,2.32,3.84,282,30,5,General
+MED00856,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00856,89010000000856,2027-06-19,2.55,3.67,595,50,5,General
+MED00857,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00857,89010000000857,2027-09-24,6.15,8.57,254,15,12,Prescription
+MED00858,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00858,89010000000858,2027-07-25,68.97,95.7,61,20,18,Hygiene
+MED00859,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00859,89010000000859,2027-12-07,2.94,5.2,499,15,18,Supplement
+MED00860,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00860,89010000000860,2029-09-08,6.43,7.92,197,10,12,Prescription
+MED00861,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00861,89010000000861,2028-08-19,48.45,64.46,40,25,12,General
+MED00862,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00862,89010000000862,2029-12-22,426.0,689.85,194,30,12,Medical Device
+MED00863,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00863,89010000000863,2028-10-08,13.76,20.65,567,15,5,Medical Supply
+MED00864,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00864,89010000000864,2028-09-14,96.28,163.0,554,20,18,Medical Device
+MED00865,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00865,89010000000865,2029-05-09,5.27,7.93,189,10,18,Supplement
+MED00866,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00866,89010000000866,2028-07-26,71.44,125.6,328,50,18,Personal Care
+MED00867,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00867,89010000000867,2028-04-16,4.1,7.27,536,50,18,Supplement
+MED00868,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00868,89010000000868,2028-10-24,82.7,102.04,330,25,18,Personal Care
+MED00869,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00869,89010000000869,2027-08-08,4.72,7.26,44,15,18,Supplement
+MED00870,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00870,89010000000870,2029-12-13,2.72,5.3,196,10,18,Supplement
+MED00871,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00871,89010000000871,2029-12-22,4.3,6.75,538,30,18,Supplement
+MED00872,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00872,89010000000872,2028-06-19,6.8,7.62,72,10,12,Prescription
+MED00873,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00873,89010000000873,2027-09-04,32.03,54.05,479,50,12,General
+MED00874,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00874,89010000000874,2029-04-18,30.93,43.69,59,30,12,General
+MED00875,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00875,89010000000875,2028-12-06,13.68,16.64,79,15,12,General
+MED00876,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00876,89010000000876,2030-03-17,26.55,42.57,394,15,12,General
+MED00877,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00877,89010000000877,2028-03-25,20.79,32.6,571,50,5,Medical Supply
+MED00878,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00878,89010000000878,2029-03-27,21.33,33.62,469,50,5,Medical Supply
+MED00879,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00879,89010000000879,2028-03-28,38.99,58.54,563,25,12,General
+MED00880,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00880,89010000000880,2029-09-17,466.88,803.3,360,20,12,Medical Device
+MED00881,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00881,89010000000881,2029-07-16,5.89,7.68,440,50,12,Prescription
+MED00882,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00882,89010000000882,2028-06-05,509.19,673.5,384,30,12,Medical Device
+MED00883,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00883,89010000000883,2029-09-26,16.22,25.21,406,10,5,Medical Supply
+MED00884,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00884,89010000000884,2027-04-27,89.57,107.3,530,15,18,Personal Care
+MED00885,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00885,89010000000885,2028-06-21,86.02,164.72,219,20,18,Medical Device
+MED00886,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00886,89010000000886,2030-05-01,18.77,26.07,523,30,5,Medical Supply
+MED00887,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00887,89010000000887,2027-06-10,2.82,4.83,471,20,18,Supplement
+MED00888,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00888,89010000000888,2028-08-17,22.06,27.69,238,20,5,Medical Supply
+MED00889,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00889,89010000000889,2030-06-02,3.68,6.87,222,50,18,Supplement
+MED00890,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00890,89010000000890,2028-03-13,37.65,57.45,499,50,12,General
+MED00891,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00891,89010000000891,2028-11-29,3.31,4.98,38,50,18,Supplement
+MED00892,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00892,89010000000892,2029-02-06,1.2,2.23,356,25,5,General
+MED00893,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00893,89010000000893,2027-04-17,27.33,36.41,391,10,12,General
+MED00894,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00894,89010000000894,2030-05-24,461.52,667.68,153,20,12,Medical Device
+MED00895,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00895,89010000000895,2029-06-06,1.25,1.85,456,30,5,General
+MED00896,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00896,89010000000896,2028-11-07,29.86,44.19,403,15,12,General
+MED00897,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00897,89010000000897,2027-07-03,19.31,29.99,561,25,5,Medical Supply
+MED00898,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00898,89010000000898,2027-12-17,33.27,49.05,138,25,12,General
+MED00899,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00899,89010000000899,2028-04-29,22.99,30.93,574,30,5,Medical Supply
+MED00900,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00900,89010000000900,2027-08-18,27.46,45.24,272,25,12,General
+MED00901,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00901,89010000000901,2027-11-10,11.9,17.06,423,25,12,General
+MED00902,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00902,89010000000902,2027-05-13,6.88,8.43,312,15,12,Prescription
+MED00903,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00903,89010000000903,2028-01-17,16.97,21.08,451,10,5,Medical Supply
+MED00904,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00904,89010000000904,2028-02-07,6.51,7.69,87,10,12,Prescription
+MED00905,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00905,89010000000905,2028-01-21,76.89,121.12,294,10,18,Personal Care
+MED00906,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00906,89010000000906,2029-10-01,93.38,161.67,482,10,18,Medical Device
+MED00907,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00907,89010000000907,2028-05-15,4.35,6.22,559,30,5,Prescription
+MED00908,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00908,89010000000908,2028-01-08,81.57,117.25,18,25,18,Personal Care
+MED00909,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00909,89010000000909,2028-08-29,1.17,2.19,174,10,5,General
+MED00910,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00910,89010000000910,2028-09-30,82.97,99.23,54,25,18,Personal Care
+MED00911,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00911,89010000000911,2028-09-30,3.62,7.82,368,10,18,Supplement
+MED00912,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00912,89010000000912,2028-07-10,4.58,6.47,389,30,18,Supplement
+MED00913,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00913,89010000000913,2029-12-11,61.53,91.24,544,10,18,Hygiene
+MED00914,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00914,89010000000914,2030-05-16,14.43,22.71,22,10,5,Medical Supply
+MED00915,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00915,89010000000915,2029-12-22,61.05,87.82,402,50,18,Hygiene
+MED00916,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00916,89010000000916,2029-03-21,6.89,9.16,309,15,12,Prescription
+MED00917,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00917,89010000000917,2027-07-29,20.21,27.59,263,25,5,Medical Supply
+MED00918,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00918,89010000000918,2030-05-04,2.34,3.94,286,15,5,General
+MED00919,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00919,89010000000919,2027-09-20,51.31,65.29,391,30,12,General
+MED00920,Antiseptic Solution 100 ml,Antiseptic,Bottle,SafeHealth,BATCH-00920,89010000000920,2029-07-26,26.27,45.71,246,30,12,General
+MED00921,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00921,89010000000921,2029-01-27,72.77,116.94,459,30,18,Personal Care
+MED00922,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00922,89010000000922,2030-04-06,19.54,32.29,207,15,5,Medical Supply
+MED00923,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00923,89010000000923,2027-12-26,5.32,8.33,440,15,18,Supplement
+MED00924,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00924,89010000000924,2029-01-03,39.26,59.39,69,30,12,General
+MED00925,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00925,89010000000925,2029-01-03,34.48,53.88,149,50,12,General
+MED00926,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00926,89010000000926,2029-07-14,34.76,53.06,310,25,12,General
+MED00927,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00927,89010000000927,2028-01-30,16.79,22.66,192,10,5,Medical Supply
+MED00928,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00928,89010000000928,2028-09-21,74.7,105.39,580,30,18,Personal Care
+MED00929,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00929,89010000000929,2029-03-29,2.74,3.27,81,50,5,General
+MED00930,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00930,89010000000930,2029-11-09,86.82,112.51,382,15,18,Personal Care
+MED00931,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-00931,89010000000931,2028-02-23,40.86,67.65,197,15,12,General
+MED00932,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00932,89010000000932,2028-09-27,2.71,4.01,422,15,5,General
+MED00933,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00933,89010000000933,2027-08-07,4.47,6.13,181,25,5,Prescription
+MED00934,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00934,89010000000934,2029-10-17,65.08,81.03,252,25,18,Hygiene
+MED00935,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00935,89010000000935,2028-12-24,4.54,7.3,403,30,18,Supplement
+MED00936,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00936,89010000000936,2030-03-04,417.3,708.94,39,30,12,Medical Device
+MED00937,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00937,89010000000937,2028-08-09,1.2,2.17,531,30,5,General
+MED00938,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00938,89010000000938,2029-05-26,513.29,662.28,528,50,12,Medical Device
+MED00939,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00939,89010000000939,2029-06-17,15.23,22.12,311,20,5,Medical Supply
+MED00940,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00940,89010000000940,2027-07-14,79.24,116.77,529,15,18,Personal Care
+MED00941,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00941,89010000000941,2030-01-13,13.14,20.42,115,15,12,General
+MED00942,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00942,89010000000942,2027-12-27,441.39,633.45,402,25,12,Medical Device
+MED00943,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00943,89010000000943,2028-05-11,14.44,23.6,465,10,5,Medical Supply
+MED00944,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00944,89010000000944,2027-12-03,40.91,58.22,93,10,12,General
+MED00945,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00945,89010000000945,2030-03-01,13.17,18.5,393,50,12,General
+MED00946,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00946,89010000000946,2029-05-08,34.62,51.85,563,25,12,General
+MED00947,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00947,89010000000947,2030-05-26,72.62,84.08,153,15,18,Hygiene
+MED00948,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00948,89010000000948,2029-07-31,1.3,2.28,315,20,5,General
+MED00949,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00949,89010000000949,2028-03-29,108.31,134.23,120,15,18,Medical Device
+MED00950,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00950,89010000000950,2027-04-19,20.05,25.9,469,25,5,Medical Supply
+MED00951,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00951,89010000000951,2029-12-29,2.62,3.57,243,15,5,General
+MED00952,Pain Relief Gel 30 g,Topical Analgesic,Tube,Relief Pharma,BATCH-00952,89010000000952,2029-09-14,33.6,46.14,81,30,12,General
+MED00953,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00953,89010000000953,2028-10-14,410.5,655.01,570,15,12,Medical Device
+MED00954,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00954,89010000000954,2027-06-08,6.4,8.88,148,10,12,Prescription
+MED00955,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00955,89010000000955,2029-01-31,88.09,171.12,89,10,18,Medical Device
+MED00956,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00956,89010000000956,2028-10-27,35.89,55.76,586,30,12,General
+MED00957,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00957,89010000000957,2029-03-31,21.84,29.42,36,10,5,Medical Supply
+MED00958,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00958,89010000000958,2027-08-10,3.66,7.12,437,30,18,Supplement
+MED00959,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00959,89010000000959,2028-10-07,3.01,4.76,337,30,18,Supplement
+MED00960,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00960,89010000000960,2027-07-22,4.33,6.34,111,30,5,Prescription
+MED00961,ORS Powder Sachet,Oral Rehydration Salts,Sachet,Wellness Remedies,BATCH-00961,89010000000961,2029-12-09,12.63,17.62,294,25,12,General
+MED00962,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00962,89010000000962,2030-06-14,5.27,8.19,362,15,18,Supplement
+MED00963,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00963,89010000000963,2029-12-27,33.54,50.58,184,30,12,General
+MED00964,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00964,89010000000964,2027-03-28,4.06,6.6,121,10,5,Prescription
+MED00965,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00965,89010000000965,2029-07-21,3.93,6.24,423,10,5,Prescription
+MED00966,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00966,89010000000966,2027-04-17,3.88,6.59,206,50,5,Prescription
+MED00967,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00967,89010000000967,2028-11-28,93.19,134.33,518,30,18,Medical Device
+MED00968,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00968,89010000000968,2029-02-21,67.74,101.46,405,50,18,Hygiene
+MED00969,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00969,89010000000969,2028-04-25,42.96,56.09,338,20,12,General
+MED00970,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00970,89010000000970,2027-06-05,32.86,52.79,139,25,12,General
+MED00971,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00971,89010000000971,2029-02-08,509.38,638.89,473,25,12,Medical Device
+MED00972,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00972,89010000000972,2028-11-27,5.35,8.31,578,50,18,Supplement
+MED00973,Paracetamol 500 mg Tablet,Paracetamol,Tablet,ABC Pharma,BATCH-00973,89010000000973,2028-05-24,2.46,3.95,591,50,5,General
+MED00974,Amoxicillin 500 mg Capsule,Amoxicillin,Capsule,MediCare Labs,BATCH-00974,89010000000974,2027-08-07,6.66,7.88,152,20,12,Prescription
+MED00975,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00975,89010000000975,2030-03-23,4.21,6.63,169,30,18,Supplement
+MED00976,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00976,89010000000976,2028-12-15,2.72,5.02,322,50,18,Supplement
+MED00977,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00977,89010000000977,2028-07-23,38.76,50.73,380,25,12,General
+MED00978,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00978,89010000000978,2028-12-03,4.97,7.27,179,10,18,Supplement
+MED00979,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00979,89010000000979,2027-09-30,3.62,6.12,454,30,5,Prescription
+MED00980,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00980,89010000000980,2028-02-03,5.65,8.66,194,20,18,Supplement
+MED00981,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00981,89010000000981,2028-12-19,5.46,7.4,335,15,18,Supplement
+MED00982,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00982,89010000000982,2027-12-21,4.55,7.98,210,50,18,Supplement
+MED00983,Calcium 500 mg Tablet,Calcium Carbonate,Tablet,VitaCare,BATCH-00983,89010000000983,2027-11-17,5.67,8.57,4,20,18,Supplement
+MED00984,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00984,89010000000984,2027-09-19,87.54,101.84,341,25,18,Personal Care
+MED00985,Digital Thermometer,Temperature Measuring Device,Piece,MedTech India,BATCH-00985,89010000000985,2027-05-10,100.67,141.92,591,20,18,Medical Device
+MED00986,Ibuprofen 400 mg Tablet,Ibuprofen,Tablet,ABC Pharma,BATCH-00986,89010000000986,2028-04-22,4.13,6.56,293,20,5,Prescription
+MED00987,Vitamin C 500 mg Tablet,Ascorbic Acid,Tablet,VitaCare,BATCH-00987,89010000000987,2028-10-03,2.91,4.52,152,15,18,Supplement
+MED00988,Baby Lotion 200 ml,Moisturizing Lotion,Bottle,Carewell,BATCH-00988,89010000000988,2030-05-14,74.23,108.63,526,10,18,Personal Care
+MED00989,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00989,89010000000989,2028-09-30,71.57,92.87,144,50,18,Hygiene
+MED00990,Cough Syrup 100 ml,Cough Suppressant Combination,Bottle,Carewell,BATCH-00990,89010000000990,2027-08-17,42.68,56.93,318,30,12,General
+MED00991,Cetirizine 10 mg Tablet,Cetirizine,Tablet,HealthPlus Pharma,BATCH-00991,89010000000991,2027-12-16,1.35,1.83,29,25,5,General
+MED00992,Multivitamin Tablet,Multivitamin,Tablet,VitaCare,BATCH-00992,89010000000992,2027-07-13,3.99,7.53,88,25,18,Supplement
+MED00993,Adhesive Bandage Pack,Adhesive Bandage,Pack,FirstAid Supplies,BATCH-00993,89010000000993,2029-09-23,19.66,28.49,364,20,5,Medical Supply
+MED00994,Glucometer,Blood Glucose Monitor,Piece,MedTech India,BATCH-00994,89010000000994,2027-09-01,419.83,771.15,476,30,12,Medical Device
+MED00995,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00995,89010000000995,2027-10-10,16.07,23.71,466,20,5,Medical Supply
+MED00996,Cotton Swabs Pack,Cotton Swabs,Pack,FirstAid Supplies,BATCH-00996,89010000000996,2029-11-12,14.04,24.73,237,15,5,Medical Supply
+MED00997,Bandage Roll 7.5 cm,Cotton Bandage,Roll,FirstAid Supplies,BATCH-00997,89010000000997,2029-04-07,19.35,26.66,401,15,5,Medical Supply
+MED00998,Hand Sanitizer 500 ml,Alcohol-based Hand Sanitizer,Bottle,CleanCare,BATCH-00998,89010000000998,2029-10-08,59.56,82.61,499,10,18,Hygiene
+MED00999,Saline Nasal Spray 20 ml,Sodium Chloride,Bottle,Carewell,BATCH-00999,89010000000999,2029-10-24,38.22,54.66,174,20,12,General
+MED01000,Antacid Suspension 200 ml,Aluminium Hydroxide + Magnesium Hydroxide,Bottle,Relief Pharma,BATCH-01000,89010000001000,2030-01-28,49.7,68.15,105,25,12,General
